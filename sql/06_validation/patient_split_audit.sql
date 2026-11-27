@@ -1,11 +1,11 @@
 -- GoogleSQL: aggregate split validation only, adapted from R247.
--- Replace YOUR_PROJECT.YOUR_DATASET with the authorized research dataset.
+-- Replace {{RESEARCH_PROJECT}}.{{RESEARCH_DATASET}} with the authorized research dataset.
 -- This is not the original cohort-selection or split-creation query.
 -- Returns aggregate counts; does not export patient identifiers.
 WITH split_rows AS (
   SELECT subject_id, stay_id, dataset_split, split_seed, split_bucket,
     MOD(MOD(FARM_FINGERPRINT(CONCAT(split_seed, ':', CAST(subject_id AS STRING))), 10000) + 10000, 10000) AS recomputed_bucket
-  FROM `YOUR_PROJECT.YOUR_DATASET.patient_splits_multisnapshot_v2`
+  FROM `{{RESEARCH_PROJECT}}.{{RESEARCH_DATASET}}.patient_splits_multisnapshot_v2`
 ),
 by_patient AS (
   SELECT subject_id, COUNT(DISTINCT dataset_split) AS n_splits,
