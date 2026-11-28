@@ -33,7 +33,7 @@ Read [artifact access](docs/ARTIFACT_ACCESS.md). Set `ICU_ARTIFACT_DIR` to an ex
 | `src/training/`, `recovered_training_sources/` | Recovered training engines and source fragments; not a complete clean training pipeline |
 | `src/evaluation/`, `src/statistics/`, `src/interpretability/` | Portable evaluation and explanation utilities |
 | `recovered_evaluation_sources/` | Original evaluation and attribution scripts; private review material, not standalone commands |
-| `notebooks/` | Three clean entrypoints with outputs removed |
+| `notebooks/` | Four clean entrypoints with outputs removed |
 | `evidence/` | Original M07 and U10 evidence packages plus selected manuscript aggregate data and figures |
 | `tests/` | Synthetic and structural tests |
 
@@ -53,3 +53,10 @@ No real patient rows, patient-level prediction arrays, fitted preprocessing tabl
 ## Final R01–R06 verification update
 
 See [final scoped reproducibility acceptance](docs/FINAL_REPRODUCIBILITY_ACCEPTANCE.md) for the later full intermediate-sequence replay, clinical TEST target reconstruction, archived nine-model metric and independent bootstrap replay, interpretability aggregate reconciliation, and CPU-only Phase 8 acceptance. Earlier scope statements describe their dated verification stage. Full raw-to-model retraining and public disclosure are not certified.
+
+
+## Researcher-editable input to prediction
+
+[Notebook 04](notebooks/04_researcher_input_to_prediction.ipynb) accepts one stay as an editable event table or a compatible local CSV/JSON file plus three pre-landmark history states. The [synthetic input files](examples/custom_inputs/) contain the same independently constructed 22 events as U04C, not MIMIC-IV rows. With no artifacts, the notebook executes an actual random-weight V4 forward pass using invented preprocessing; the outputs are explicitly not clinical predictions. In authorized mode, point to external frozen artifacts and select V4 or any of the comparator groups (all groups cover nine models). The interface validates event/availability times, rejects extra columns and unknown mappings, uses frozen preprocessing in authorized mode, and returns four-class probabilities, eligibility status, masked probabilities and top eligible outcomes in memory. It neither downloads clinical artifacts nor writes patient-level outputs. See [artifact access](docs/ARTIFACT_ACCESS.md) and [input format](examples/custom_inputs/README.md).
+
+Local acceptance of the added interface covers synthetic CSV/JSON ingestion, actual random-weight architecture execution, edited-input sensitivity, history adjustment, invalid inputs and the new notebook. The new custom-input wrapper has not yet been freshly verified using the authorized trained checkpoints; the original checkpoint adapters retain their separate Phase 7D acceptance. Full clinical retraining and public disclosure are not certified.

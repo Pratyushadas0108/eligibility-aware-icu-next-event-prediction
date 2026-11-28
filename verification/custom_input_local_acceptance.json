@@ -1,0 +1,25 @@
+{
+  "status": "CUSTOM_INPUT_SYNTHETIC_ACCEPTANCE_PASS",
+  "automated_tests_passed": 24,
+  "new_interface_tests_passed": 4,
+  "new_notebook_execution_pass": true,
+  "synthetic_csv_json_equivalent": true,
+  "synthetic_event_count": 22,
+  "actual_v4_random_weight_forward_executed": true,
+  "changed_input_changes_output": true,
+  "eligibility_mask_and_unknown_history_verified": true,
+  "authorized_custom_input_checkpoint_execution_pass": false,
+  "authorized_custom_input_checkpoint_execution_attempted": false,
+  "patient_records_exported": false,
+  "training_executed": false,
+  "python_version": "3.13.5",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "torch": "2.10.0+cpu",
+    "xgboost": "3.1.3",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.4",
+    "pytest": "9.0.2"
+  }
+}

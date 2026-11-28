@@ -20,3 +20,8 @@ For the new refactored adapters, the author-reported Phase 7D artifact-backed CP
 ## Final R01–R06 verification update
 
 See [final scoped reproducibility acceptance](FINAL_REPRODUCIBILITY_ACCEPTANCE.md) for the later full intermediate-sequence replay, clinical TEST target reconstruction, archived nine-model metric and independent bootstrap replay, interpretability aggregate reconciliation, and CPU-only Phase 8 acceptance. Earlier scope statements describe their dated verification stage. Full raw-to-model retraining and public disclosure are not certified.
+
+
+## D. Researcher-provided inputs
+
+Run `notebooks/04_researcher_input_to_prediction.ipynb` from the repository root or notebooks directory. See `examples/custom_inputs/README.md` for the exact CSV/JSON and history contract. Default mode uses the actual V4 architecture with random weights and artificial preprocessing; it verifies input/output usability, not research performance. Authorized mode uses the original frozen TRAIN preprocessing and checkpoint adapters without fitting new statistics. Choose `MODEL_GROUPS_TO_RUN = MODEL_GROUPS` for all nine models when every artifact and the original MOMENT package are available. Never put clinical files or output into Git. The original notebooks 02–03 still provide fixed-case parity checks, and the new wrapper requires its own authorized acceptance. No raw-to-training workflow is implied.

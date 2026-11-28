@@ -1,0 +1,11 @@
+{
+  "AKI": {
+    "status": "absent"
+  },
+  "Invasive ventilation": {
+    "status": "absent"
+  },
+  "Vasopressor": {
+    "status": "absent"
+  }
+}
