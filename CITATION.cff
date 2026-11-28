@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the software using these metadata and record the exact commit or released version used."
 title: "Eligibility-aware ICU next-event prediction"
 type: software
+license: MIT
 authors:
   - family-names: Das
     given-names: Pratyusha
