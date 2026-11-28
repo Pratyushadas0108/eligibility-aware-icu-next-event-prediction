@@ -12,4 +12,4 @@ First planned academic software release supporting the retrospective MIMIC-IV el
 - Four executable notebooks, including an editable synthetic/authorized input interface.
 - Installation instructions, citation metadata and artifact-free CPU checks.
 
-This is a release candidate, not a published release. No clinical data, fitted preprocessing or clinical checkpoints are intended for distribution. The public file set, license, author metadata, CI outcome and disclosure approval must be confirmed before tagging or creating a release. Full raw-data-to-training-to-results reproduction is not certified. See `docs/RELEASE_REVIEW.md`.
+This is a release candidate, not a published release. No clinical data, fitted preprocessing or clinical checkpoints are intended for distribution. The owner confirmed MIT licensing and author metadata and enabled public visibility. Final public file-set disclosure, third-party review and updated CI must be confirmed before tagging or creating a release. Full raw-data-to-training-to-results reproduction is not certified. See `docs/RELEASE_REVIEW.md`.
