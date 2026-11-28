@@ -2,7 +2,7 @@
 
 Research software for predicting the earliest eligible complication from irregular ICU observations in MIMIC-IV v3.1. This repository supports the accompanying research manuscript in preparation for BMC Digital Health.
 
-> **Release status:** private author-review candidate. Public distribution and project-code licensing require approval. Research use only; not validated for clinical decision-making.
+> **Release status:** public pre-release research repository. The original project software is MIT-licensed; final disclosure review and versioned release are pending. Research use only; not validated for clinical decision-making.
 
 ## Research overview
 
@@ -76,4 +76,4 @@ Access [MIMIC-IV v3.1](https://physionet.org/content/mimiciv/3.1/) through Physi
 
 ## Citation, licensing and release
 
-Use [CITATION.cff](CITATION.cff) to cite the software and record the exact Git commit used. A manuscript DOI and a versioned software release will be added only when confirmed. The proposed project-code license is under review; existing third-party notices remain in [licenses/](licenses/). See the [licensing review](docs/LICENSE_REVIEW.md), [release checklist](docs/RELEASE_REVIEW.md), [privacy audit](docs/PUBLICATION_PRIVACY_AUDIT.md) and [planned release notes](CHANGELOG.md). No public release or redistribution authorization is asserted.
+Use [CITATION.cff](CITATION.cff) to cite the software and record the exact Git commit used. A manuscript DOI and a versioned software release will be added only when confirmed. Original project-owned software is licensed under [MIT](LICENSE); existing third-party notices remain in [licenses/](licenses/). See the [licensing review](docs/LICENSE_REVIEW.md), [release checklist](docs/RELEASE_REVIEW.md), [privacy audit](docs/PUBLICATION_PRIVACY_AUDIT.md) and [planned release notes](CHANGELOG.md). No versioned release has yet been issued. The MIT license does not grant rights to MIMIC-IV data, restricted derivatives, or third-party materials.
