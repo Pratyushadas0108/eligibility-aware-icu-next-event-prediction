@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software using these metadata and record the exact commit or released version used."
+title: "Eligibility-aware ICU next-event prediction"
+type: software
+authors:
+  - family-names: Das
+    given-names: Pratyusha
+    orcid: "https://orcid.org/0009-0001-4250-0420"
+  - family-names: Shasank
+    given-names: "M. Uday"
+  - family-names: Ramani
+    given-names: "M. Lakshmi"
+  - family-names: Dey
+    given-names: Ashmita
+repository-code: "https://github.com/Pratyushadas0108/eligibility-aware-icu-next-event-prediction"
+keywords:
+  - MIMIC-IV
+  - intensive care
+  - irregular clinical time series
+  - transformer
+  - eligibility-aware prediction
+  - reproducibility

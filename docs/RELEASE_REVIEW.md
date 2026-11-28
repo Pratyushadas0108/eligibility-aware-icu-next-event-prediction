@@ -1,12 +1,24 @@
-# Private staging and release review
+# Academic release checklist
 
-Do not publish this candidate or alter repository visibility until the authors approve the release.
+**Current state: private.** Do not make this repository public or publish a release until the gates below are satisfied.
 
-Required review:
-- Compare every path against the existing private GitHub base, preserve original code and resolve overlap deliberately.
-- Recheck original source and notebook cells for embedded credentials, private paths, patient identifiers, and other restricted information. Output removal and extension screening are insufficient to certify privacy.
-- Confirm MIMIC-IV data-use terms and authorization for distribution of any derived artifacts. No real patient data or fitted artifacts should be added by default.
-- STraTS notice is retained in `licenses/STraTS-MIT.txt`; verify against original upstream revision and all copied/adapted portions. MOMENT source is external, not bundled; confirm original license, dependency licenses and model weight terms. Authors must select a license for their own code and approve its scope. No project-wide open-source license is invented here.
-- Verify aggregate figures/tables against the final manuscript, including cohort, model labels, observation and horizon, and the previously evaluated TEST qualification. Avoid claiming performance from the synthetic case.
-- Run new checkpoint-backed notebooks with authorized local artifacts, verify actual paths/configuration, and record clean-environment versions. Execute authorized SQL and full original pipeline checks if a full reproducibility claim is intended.
-- Ensure the code availability statement accurately describes release scope and restrictions; no claim that all data, weights or end-to-end reproducibility are public.
+| Gate | Required evidence | Status |
+|---|---|---|
+| Source integrity | Root manifest and synthetic tests | Local rerun recorded in publication audit |
+| Notebook usability | Four artifact-free runs; authorized inference scope separately documented | See verification records |
+| Remote CI | Successful fresh-install synthetic workflow | Await GitHub run |
+| Citation | Author names/order, ORCID and software metadata confirmed by authors | Prepared; confirmation pending |
+| License | Original-code rights-holder approval and third-party review | Pending; see LICENSE_REVIEW.md |
+| Privacy | Review aggregate disclosure, original-source paths, all history, metadata and hidden refs | Automated/visible-history checks complete within recorded scope; manual approval pending |
+| Manuscript | Final title, figures, metrics and availability statement aligned | Pending final manuscript approval |
+| Public release | Approved public snapshot, version and immutable commit | Proposed v1.0.0; not tagged or published |
+
+## Release sequence
+
+1. Approve the final author list and project-owned code license. Add the root LICENSE only after approval.
+2. Approve an explicit public file allowlist and review historical paths and aggregate derivatives. If historical files cannot be released, create a separate clean approved public snapshot rather than simply deleting files from the tip and exposing their history. Retain private provenance independently. Do not rewrite or discard private history without explicit approval.
+3. Run integrity, synthetic tests, notebook checks and fresh-install CI on the intended release snapshot. Reconcile the manuscript against its exact commit.
+4. Confirm third-party terms and any PhysioNet disclosure obligations. Confirm GitHub visibility, collaborators, branches, tags, pull requests, release assets and any hidden refs from a repository-owner environment.
+5. After approvals, create the `v1.0.0` tag and release using the approved commit. Update citation version and date to the actual release. If desired, archive the approved software release in Zenodo and add its verified DOI only after registration.
+
+Never publish restricted clinical data, patient-level predictions, fitted clinical artifacts or original trained weights without applicable permission. Do not claim a complete end-to-end clinical retraining reproduction or prospective validation. The original authorized inference parity and later custom-interface synthetic acceptance have different scopes. See `FINAL_REPRODUCIBILITY_ACCEPTANCE.md` and `PUBLICATION_PRIVACY_AUDIT.md`.
