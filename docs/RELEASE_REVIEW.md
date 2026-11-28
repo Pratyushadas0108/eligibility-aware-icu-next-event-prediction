@@ -1,14 +1,14 @@
 # Academic release checklist
 
-**Current state: private.** Do not make this repository public or publish a release until the gates below are satisfied.
+**Current state: public pre-release.** Owner enabled public visibility before final disclosure review. Temporary private visibility is recommended until the privacy gates are satisfied. Do not tag or publish a versioned release yet.
 
 | Gate | Required evidence | Status |
 |---|---|---|
 | Source integrity | Root manifest and synthetic tests | Local rerun recorded in publication audit |
 | Notebook usability | Four artifact-free runs; authorized inference scope separately documented | See verification records |
-| Remote CI | Successful fresh-install synthetic workflow | Await GitHub run |
-| Citation | Author names/order, ORCID and software metadata confirmed by authors | Prepared; confirmation pending |
-| License | Original-code rights-holder approval and third-party review | Pending; see LICENSE_REVIEW.md |
+| Remote CI | Successful fresh-install synthetic workflow | Prior run 46146507696 passed; updated snapshot requires fresh CI |
+| Citation | Author names/order, ORCID and software metadata confirmed by authors | Author order and first-author ORCID confirmed by owner; other ORCIDs omitted |
+| License | Original-code rights-holder approval and third-party review | MIT approved by owner and added; third-party review pending |
 | Privacy | Review aggregate disclosure, original-source paths, all history, metadata and hidden refs | Automated/visible-history checks complete within recorded scope; manual approval pending |
 | Manuscript | Final title, figures, metrics and availability statement aligned | Pending final manuscript approval |
 | Public release | Approved public snapshot, version and immutable commit | Proposed v1.0.0; not tagged or published |
