@@ -1,0 +1,6 @@
+# Phase 3 and 4 integration overlay — review required
+Phase 3: all three previously missing hourly table producers recovered from two successful BigQuery parent jobs. Tracked historical SQL dependencies are resolved using this overlay plus existing GitHub files. Execution order documented. All 12 local SQL templates rendered successfully; no BigQuery replay performed. Corrected final raw-event encoding and checkpoint parity remain to be verified.
+
+Phase 4: includes recovered model architectures, historical LSTM/MLP, selected XGBoost factory, logistic configuration, original MOMENT functions, and training source fragments. All 19 Python files parsed, two V4 unit tests passed. This is not a complete runnable nine-model training pipeline. Remaining: bind runtime dependencies to original training engines, verify frozen MOMENT grid mapping and training contract, exact logistic fit settings, checkpoint parity and upstream licensing (especially STraTS and MOMENT). Do not redistribute upstream code without license review. No trained weights or patient records included intentionally. Source fragments and metadata still require release review.
+
+Use as a staged overlay; compare against existing repository paths before replacing. No GitHub changes performed in this revision. Do not treat this as a certified public release.

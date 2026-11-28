@@ -1,0 +1,20 @@
+[
+  {
+    "path": "sql/01_cohort/01_cohort_and_splits.sql",
+    "source_sha256": "4d0e88aefdc6f8eca74995d7bd823ea64e22cd0a9eae25f44642c20780e198be",
+    "template_sha256": "99f743dd051dab6b4d57f9c54b2b92c4edfea3d8e6b7bf6e0399af5023d80649",
+    "replacement_counts": {
+      "{{RESEARCH_PROJECT}}": 5,
+      "{{RESEARCH_DATASET}}": 5
+    }
+  },
+  {
+    "path": "sql/01_cohort/02_outcome_enriched_sampling.sql",
+    "source_sha256": "2faec24c40241cc0c190dae56976ca441134bbcb868cb8a211e9965cc895e416",
+    "template_sha256": "384bc669411a6e5630943e0852b9961af63f6c13f3ed5526bd9b3e5d44fd44d6",
+    "replacement_counts": {
+      "{{RESEARCH_PROJECT}}": 27,
+      "{{RESEARCH_DATASET}}": 27
+    }
+  }
+]

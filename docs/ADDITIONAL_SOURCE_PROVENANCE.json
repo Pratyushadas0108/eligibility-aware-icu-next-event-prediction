@@ -1,0 +1,50 @@
+{
+  "sql/02_outcomes/05a_clinical_evidence.sql": {
+    "archive": "BMC_pro_COMPLETE_RECOVERY(1).zip",
+    "member": "MIMIC_IV_Colab_Project/reports/paper_final/upstream_availability_source_20261027T082657_249625Z/vasoactive_evidence_multisnapshot_v2_parent_1.sql",
+    "original_sha256": "73035c8e4babe363de7b268dfe50721063c4cb20ad35bde16063d3818b33f2eb",
+    "packaged_sha256": "43762a21a93ae87b9fa3ac9269d7d151cb958563270b2223239c5ae7a8545a27"
+  },
+  "sql/02_outcomes/05b_original_multilabel_targets.sql": {
+    "archive": "BMC_MAIN_100GB_COMPLETE_RECOVERY.zip",
+    "member": "MIMIC_IV_Colab_Project/reports/paper_final/history_source_lineage_20261027T105053_175811Z/multilabel_outcomes_multisnapshot_v2_parent_1.sql",
+    "original_sha256": "6ff7fec177000135de7a9295fb83841c19903d610d0ee708e4ab5c456f23615c",
+    "packaged_sha256": "85a672a5678d3842112b7657be70a9b9b8e9705f513acc3c956e295fab1067e5"
+  },
+  "sql/04_predictors/06b_laboratory_extraction.sql": {
+    "archive": "BMC_MAIN_100GB_COMPLETE_RECOVERY.zip",
+    "member": "MIMIC_IV_Colab_Project/reports/paper_final/laboratory_availability_source_20261027T131624_840366Z/laboratory_parent_1.sql",
+    "original_sha256": "85d9d4f1fa7df1d219f6c62888f45a99d5732ff5c1ed44523417c28bad407127",
+    "packaged_sha256": "2e04a9d6a2c1939ee0c0b5d27e74534ebc6d357d317a5195a620596eb288a632"
+  },
+  "sql/04_predictors/06b_laboratory_correction.sql": {
+    "archive": "BMC_MAIN_100GB_COMPLETE_RECOVERY.zip",
+    "member": "MIMIC_IV_Colab_Project/reports/paper_final/upstream_availability_source_20261027T082657_249625Z/laboratory_events_multisnapshot_v2_1_parent_1.sql",
+    "original_sha256": "72dec8a928dedde797bcfd77850564f46bcd69618eb3706cd9eecddbbc6bf9b6",
+    "packaged_sha256": "f920f1cb7a5ec8dc7b3fab2f050d34152d2b54f591b1ca38050e349342b19ff5"
+  },
+  "configs/models/standard_transformer.json": {
+    "archive": "BMC_MAIN_100GB_COMPLETE_RECOVERY.zip",
+    "member": "16_transformer_xai_extension/03_baseline_transformers/B01_training_runs/frozen_B01_training_config.json",
+    "original_sha256": "1a6e9f3ce89509d98b2f5dcf3edc202734f2b8bc9415ba5d5e82d448fa2ca504",
+    "packaged_sha256": "56f4791cc0e5f92a416f6696758ca6bf90dd77b0104ec41399a2b8ee0f165041"
+  },
+  "configs/models/xgboost_search.json": {
+    "archive": "BMC_MAIN_100GB_COMPLETE_RECOVERY.zip",
+    "member": "MIMIC_IV_Colab_Project/reports/paper_final/corrective_development_20261027T173952_080332Z/matched_baseline_contract_R229_20261031T203810_368811Z/xgboost_refit_v1/run_config.json",
+    "original_sha256": "0d8bb61f7c817607f84599fe486637cc1213969a8ba26273062de0b9d20ada6f",
+    "packaged_sha256": "7b084f67870cc22192517b0e7cdea942671942b16c5abd1c0a421d4d0756d665"
+  },
+  "configs/models/xgboost_selected.json": {
+    "archive": "BMC_MAIN_100GB_COMPLETE_RECOVERY.zip",
+    "member": "MIMIC_IV_Colab_Project/reports/paper_final/corrective_development_20261027T173952_080332Z/matched_baseline_contract_R229_20261031T203810_368811Z/xgboost_refit_v1/selected_configuration.json",
+    "original_sha256": "bc9558bc98821d8e62f9e3d023b584a7dce3a6820a25b2edd49ae71cf0f4a26f",
+    "packaged_sha256": "a13035df599a003ef1f98d615ad7f5ee34ed7e06da3e150c2f7b363c098c7573"
+  },
+  "configs/models/strats.json": {
+    "archive": "BMC_MAIN_100GB_COMPLETE_RECOVERY.zip",
+    "member": "paper2_complete_test_extension/final_recovered_artifacts/recovered_artifacts/MIMIC_A100_Training_Outputs/CELL_028_STRATS_implementation/training_config.json",
+    "original_sha256": "c591d7855b5549606a1c5b40e7c8c17c9850056796faf1b5408a30bb102b7b4f",
+    "packaged_sha256": "e50ab1ebd612dff555c13dee0ea4b786b290d6ae700b2b1c39614a9e40965f51"
+  }
+}

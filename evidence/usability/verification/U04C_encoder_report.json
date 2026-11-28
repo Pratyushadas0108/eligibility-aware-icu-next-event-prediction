@@ -1,0 +1,26 @@
+{
+  "encoding_audit": {
+    "original_events": 22,
+    "retained_events": 22,
+    "truncated_events": 0,
+    "unknown_features": 0,
+    "numeric_events": 22,
+    "categorical_events": 0,
+    "no_event_token_used": false,
+    "gaps_computed_before_truncation": true
+  },
+  "tests": {
+    "deterministic_ordering": true,
+    "empty_sequence": true,
+    "latest_512_truncation": true,
+    "gap_preserved_before_truncation": true,
+    "future_availability_rejected": true,
+    "unsupported_unit_rejected": true
+  },
+  "synthetic_encoder_tests_pass": true,
+  "archived_real_sequence_parity_verified": false,
+  "vocabulary_sha256": "a7ab2afdc564f5731bb2603e7de2920a705b4f66489b9f214e94d9097993f341",
+  "normalization_sha256": "d54f15248b9d1fc58b565a0a7a7202ba4b592388a9e355938d6ff4d28d019fc5",
+  "preprocessing_refitted": false,
+  "training_executed": false
+}

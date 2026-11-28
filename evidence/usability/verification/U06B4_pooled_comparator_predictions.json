@@ -1,0 +1,85 @@
+{
+  "class_order": [
+    "No selected event",
+    "AKI",
+    "Invasive ventilation",
+    "Vasopressor"
+  ],
+  "validation_stays": 2621,
+  "pooled_dimensions": 414,
+  "exact_pooled_feature_parity": true,
+  "logistic_validation_replay_pass": true,
+  "logistic_maximum_probability_error": 5.551115123125783e-16,
+  "xgboost_validation_results": [
+    {
+      "seed": 2026,
+      "validation_stays": 2621,
+      "active_boosting_rounds": 400,
+      "exact_prediction_match": true,
+      "maximum_probability_error": 0.0,
+      "mean_probability_error": 0.0,
+      "top1_agreement": 1.0,
+      "prediction_parity_pass": true
+    },
+    {
+      "seed": 2027,
+      "validation_stays": 2621,
+      "active_boosting_rounds": 400,
+      "exact_prediction_match": true,
+      "maximum_probability_error": 0.0,
+      "mean_probability_error": 0.0,
+      "top1_agreement": 1.0,
+      "prediction_parity_pass": true
+    },
+    {
+      "seed": 2028,
+      "validation_stays": 2621,
+      "active_boosting_rounds": 400,
+      "exact_prediction_match": true,
+      "maximum_probability_error": 0.0,
+      "mean_probability_error": 0.0,
+      "top1_agreement": 1.0,
+      "prediction_parity_pass": true
+    }
+  ],
+  "xgboost_preprocessing": "saved_pooled",
+  "xgboost_input_representation": "verified_scaled_pooled_features",
+  "synthetic_input": true,
+  "logistic_probabilities": [
+    0.41854921917001014,
+    0.45711800047194145,
+    0.10672940042307816,
+    0.017603379934970284
+  ],
+  "xgboost_seed_probabilities": [
+    [
+      0.42084363102912903,
+      0.3111075162887573,
+      0.22858697175979614,
+      0.039461899548769
+    ],
+    [
+      0.43353036046028137,
+      0.30510300397872925,
+      0.21892809867858887,
+      0.04243847727775574
+    ],
+    [
+      0.39509567618370056,
+      0.30099213123321533,
+      0.26870882511138916,
+      0.03520337492227554
+    ]
+  ],
+  "xgboost_ensemble_probabilities": [
+    0.4164898892243703,
+    0.30573421716690063,
+    0.2387412985165914,
+    0.03903458391626676
+  ],
+  "actual_trained_models_used": true,
+  "clinical_comparator_inference_pass": true,
+  "training_executed": false,
+  "preprocessing_refitted": false,
+  "patient_records_exported": false
+}

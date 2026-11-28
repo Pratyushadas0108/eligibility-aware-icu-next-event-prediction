@@ -1,0 +1,16 @@
+{
+  "sql/04_predictors/06a_hourly_grid_and_vitals.sql": {
+    "job_id": "job_j2B9HwZpLYf44UdRukgYeHPbXq7v",
+    "original_sha256": "5aa0115d22d3fa7d1da6e170f79f5c5768f413b2bca8d95a4d112052e8b4dbdf",
+    "portable_sha256": "647d3e9220826d42b8675dbb75ae77527a590f7b882b7dfd717f429dce438258",
+    "historical_status": "DONE, no error",
+    "change": "research namespace replacement only; trailing record newline stripped"
+  },
+  "sql/04_predictors/06c_hourly_clinical_support.sql": {
+    "job_id": "job_DWAzJr9KmMxlz1vwrTELBu7K2kv-",
+    "original_sha256": "821b0370e8208644bb8b8bf23df2a29863e2d371affa9cc88378feafc1cf5284",
+    "portable_sha256": "c30f53f390be413723cfc25a9b6d0b3ecc2aed6e7eddce311bc39d2a9d5354bf",
+    "historical_status": "DONE, no error",
+    "change": "research namespace replacement only; trailing record newline stripped"
+  }
+}

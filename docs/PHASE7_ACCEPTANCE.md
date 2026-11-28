@@ -1,0 +1,16 @@
+# Phase 7 acceptance record — private candidate
+
+## Completed locally
+- All 26 GitHub base files preserved at their original or explicitly archived locations; original blob fingerprints verified against the retrieved main tree. No remote changes.
+- 17 historical canonical SQL scripts plus the read-only split audit render with dummy identifiers. Three duplicate aliases are retained outside the execution tree. No BigQuery execution was performed.
+- 20 automated tests passed; one non-blocking scikit-learn penalty deprecation warning. Three notebooks executed in fresh kernels; notebook 01 exercised synthetic evidence, notebooks 02 and 03 exercised readiness only without artifacts.
+- All 63 aggregate metric values and 18 confidence-interval endpoints in the available main.pdf Table 3 matched the archived evidence at manuscript rounding. The original U10/M07 evidence remains unchanged.
+- Automated screening found no prohibited file extensions, unexpected NPZ archives, identifier keys/columns, executed notebook outputs or tested credential patterns. This is not a public disclosure certificate.
+- The current prediction horizon is (12,36), not (12,36]. The historical U10 README is preserved verbatim for evidence integrity; its wording 'through hour 36' must not override executable strict-future adjudication. Historical snapshot metadata may use different boundaries.
+
+## Pending acceptance
+Run `python scripts/phase7_authorized_acceptance.py --drive-root /content/drive/MyDrive --report /content/drive/MyDrive/REPOSITORY_FINAL_VERIFICATION/PHASE7_AUTHORIZED_ACCEPTANCE.json` in the authorized original Colab environment (CPU first). This checks original artifact hashes, synthetic tensor equality, all nine model outputs at absolute tolerance 1e-5 and top-1 equality, and actual execution of all three new notebooks. It exports only an aggregate report. No training or clinical records are required. The script itself was syntax checked locally; its checkpoint-dependent paths have not been executed here. The original public backbone config is recorded at run time, not independently matched to a historical config hash. The archived MOMENT package is taken from the original authorized location, not downloaded.
+
+Before a public release, all authors/institution must approve the disclosure scope and license. The included STraTS MIT notice is retained, and upstream MOMENT is MIT; exact pinned-revision license retrieval remains to be confirmed. The original MOMENT package is not bundled. Do not redistribute patient records, restricted derived arrays, fitted statistics, vocabularies or trained weights by default. PhysioNet MIMIC-IV v3.1: https://physionet.org/content/mimiciv/3.1/ ; credentialed license: https://physionet.org/about/licenses/physionet-credentialed-health-data-license-150/ . Upstream STraTS: https://github.com/sindhura97/STraTS ; MOMENT: https://github.com/moment-timeseries-foundation-model/moment . No project-wide license has been assigned without authorization.
+
+A complete authorized BigQuery-to-training-to-results replay remains unverified. Historical scoped replay evidence is not equivalent to a new end-to-end run. Do not claim full independent reproducibility or clinical validation. Phase 8 must explicitly preserve the private repository until acceptance and disclosure decisions are complete.

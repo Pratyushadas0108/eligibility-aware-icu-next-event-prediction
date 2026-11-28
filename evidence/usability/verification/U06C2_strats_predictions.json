@@ -1,0 +1,62 @@
+{
+  "model": "STraTS",
+  "class_order": [
+    "No selected event",
+    "AKI",
+    "Invasive ventilation",
+    "Vasopressor"
+  ],
+  "dictionary_sha256": "ca9bc5a048c1fc3359ca9bfa9c2fe5e9659956f1e7686e73684869f275687be3",
+  "source_sha256": "02065230808b26968869fffc5b0cda9b0696c06cce227bfc284ec1d0d3dcc96b",
+  "checkpoint_records": [
+    {
+      "seed": 2026,
+      "checkpoint_sha256": "590bd379b1d545d447fa44ecf589e3484cad991f2f390004aa07141b11fc78cc",
+      "strict_loading": true,
+      "parameters": 307376
+    },
+    {
+      "seed": 2027,
+      "checkpoint_sha256": "16376d7f28883f3e991734a2a20607ab4f9f0464604fae83dbdfb5f9d3f30251",
+      "strict_loading": true,
+      "parameters": 307376
+    },
+    {
+      "seed": 2028,
+      "checkpoint_sha256": "bb37fb027083c9d082dc027784e4f914688a803b0befae2e9fd8726d1f08a47f",
+      "strict_loading": true,
+      "parameters": 307376
+    }
+  ],
+  "triplets": 22,
+  "unknown_variables": 0,
+  "seed_probabilities": [
+    [
+      0.36935359239578247,
+      0.09913951903581619,
+      0.3457910120487213,
+      0.1857159286737442
+    ],
+    [
+      0.363883912563324,
+      0.1462256759405136,
+      0.37966546416282654,
+      0.11022502183914185
+    ],
+    [
+      0.5157906413078308,
+      0.015084201470017433,
+      0.25418052077293396,
+      0.21494460105895996
+    ]
+  ],
+  "ensemble_probabilities": [
+    0.41634271542231244,
+    0.08681646548211575,
+    0.32654566566149396,
+    0.170295183857282
+  ],
+  "synthetic_input": true,
+  "actual_trained_models_used": true,
+  "training_executed": false
+}

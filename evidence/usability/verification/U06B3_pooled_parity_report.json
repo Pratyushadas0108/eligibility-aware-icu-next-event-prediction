@@ -1,0 +1,36 @@
+{
+  "historical_validation_stays": 4500,
+  "outside_matched_cohort": 1879,
+  "matched_validation_stays": 2621,
+  "missing_matched_stays": 0,
+  "pooled_dimensions": 414,
+  "maximum_pooled_error": 0.0,
+  "mean_pooled_error": 0.0,
+  "exact_pooled_parity": true,
+  "numerical_pooled_parity": true,
+  "feature_block_results": {
+    "numeric_means": {
+      "maximum_error": 0.0,
+      "mean_error": 0.0,
+      "parity_pass": true
+    },
+    "numeric_last": {
+      "maximum_error": 0.0,
+      "mean_error": 0.0,
+      "parity_pass": true
+    },
+    "feature_fractions": {
+      "maximum_error": 0.0,
+      "mean_error": 0.0,
+      "parity_pass": true
+    },
+    "category_fractions": {
+      "maximum_error": 0.0,
+      "mean_error": 0.0,
+      "parity_pass": true
+    }
+  },
+  "training_executed": false,
+  "preprocessing_refitted": false,
+  "patient_records_exported": false
+}

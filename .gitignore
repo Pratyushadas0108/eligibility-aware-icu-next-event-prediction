@@ -20,3 +20,17 @@ checkpoints/
 private/
 restricted/
 outputs/
+.pytest_cache/
+*.pyc
+artifacts/
+*.pickle
+*.csv.gz
+*.sql.gz
+*.tar.gz
+*.zip
+*.sqlite
+*.db
+*.log
+verification/authorized_acceptance.json
+!evidence/usability/synthetic_examples/U04C_synthetic_encoded_inputs.npz
+!evidence/usability/synthetic_examples/U06D1_synthetic_moment_grid.npz

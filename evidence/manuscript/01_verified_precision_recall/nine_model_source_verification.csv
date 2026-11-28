@@ -1,0 +1,10 @@
+model,source_archive,maximum_probability_difference,cohort_alignment,probability_agreement
+V4 Transformer,RESTRICTED_final_matched_test_predictions.npz,0.0,PASS,PASS
+Original Transformer,RESTRICTED_final_matched_test_predictions.npz,0.0,PASS,PASS
+XGBoost,RESTRICTED_final_matched_test_predictions.npz,0.0,PASS,PASS
+Standard Transformer,RESTRICTED_final_matched_test_predictions.npz,0.0,PASS,PASS
+Logistic regression,RESTRICTED_final_matched_test_predictions.npz,0.0,PASS,PASS
+Frozen MOMENT,RESTRICTED_test_predictions.npz,0.0,PASS,PASS
+Fine-tuned MOMENT,RESTRICTED_test_predictions.npz,0.0,PASS,PASS
+Random-init MOMENT,RESTRICTED_test_predictions.npz,0.0,PASS,PASS
+STraTS,RESTRICTED_test_predictions.npz,0.0,PASS,PASS

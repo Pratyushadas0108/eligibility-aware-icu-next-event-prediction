@@ -1,0 +1,46 @@
+{
+  "model": "V4_CONFIRM_C",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "input_type": "synthetic clinical measurements",
+  "actual_trained_checkpoints_used": true,
+  "class_order": [
+    "No selected event",
+    "AKI",
+    "Invasive ventilation",
+    "Vasopressor"
+  ],
+  "seed_probabilities": [
+    [
+      0.26963749527931213,
+      0.007018401753157377,
+      0.3299259543418884,
+      0.39341819286346436
+    ],
+    [
+      0.19082683324813843,
+      0.001723456080071628,
+      0.7330712080001831,
+      0.07437849789857864
+    ],
+    [
+      0.6084875464439392,
+      0.009182491339743137,
+      0.24840378761291504,
+      0.1339261829853058
+    ]
+  ],
+  "ensemble_probabilities": [
+    0.35631729165712994,
+    0.005974783057657381,
+    0.43713364998499554,
+    0.20057429124911627
+  ],
+  "original_top1": "Invasive ventilation",
+  "eligibility_mask_applied": false,
+  "clinical_validation_claimed": false,
+  "training_executed": false
+}

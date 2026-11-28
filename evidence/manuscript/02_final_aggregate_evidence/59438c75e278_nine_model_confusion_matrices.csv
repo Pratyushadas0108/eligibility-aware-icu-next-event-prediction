@@ -1,0 +1,145 @@
+model_id,model,actual_class,predicted_class,count
+V4,V4 Transformer,No selected event,No selected event,93
+V4,V4 Transformer,No selected event,AKI,353
+V4,V4 Transformer,No selected event,Invasive ventilation,16
+V4,V4 Transformer,No selected event,Vasopressor,18
+V4,V4 Transformer,AKI,No selected event,38
+V4,V4 Transformer,AKI,AKI,1927
+V4,V4 Transformer,AKI,Invasive ventilation,18
+V4,V4 Transformer,AKI,Vasopressor,10
+V4,V4 Transformer,Invasive ventilation,No selected event,19
+V4,V4 Transformer,Invasive ventilation,AKI,105
+V4,V4 Transformer,Invasive ventilation,Invasive ventilation,22
+V4,V4 Transformer,Invasive ventilation,Vasopressor,2
+V4,V4 Transformer,Vasopressor,No selected event,17
+V4,V4 Transformer,Vasopressor,AKI,74
+V4,V4 Transformer,Vasopressor,Invasive ventilation,4
+V4,V4 Transformer,Vasopressor,Vasopressor,19
+ORIGINAL,Original Transformer,No selected event,No selected event,130
+ORIGINAL,Original Transformer,No selected event,AKI,329
+ORIGINAL,Original Transformer,No selected event,Invasive ventilation,11
+ORIGINAL,Original Transformer,No selected event,Vasopressor,10
+ORIGINAL,Original Transformer,AKI,No selected event,78
+ORIGINAL,Original Transformer,AKI,AKI,1894
+ORIGINAL,Original Transformer,AKI,Invasive ventilation,6
+ORIGINAL,Original Transformer,AKI,Vasopressor,15
+ORIGINAL,Original Transformer,Invasive ventilation,No selected event,34
+ORIGINAL,Original Transformer,Invasive ventilation,AKI,97
+ORIGINAL,Original Transformer,Invasive ventilation,Invasive ventilation,14
+ORIGINAL,Original Transformer,Invasive ventilation,Vasopressor,3
+ORIGINAL,Original Transformer,Vasopressor,No selected event,31
+ORIGINAL,Original Transformer,Vasopressor,AKI,66
+ORIGINAL,Original Transformer,Vasopressor,Invasive ventilation,4
+ORIGINAL,Original Transformer,Vasopressor,Vasopressor,13
+XGB,XGBoost,No selected event,No selected event,93
+XGB,XGBoost,No selected event,AKI,378
+XGB,XGBoost,No selected event,Invasive ventilation,5
+XGB,XGBoost,No selected event,Vasopressor,4
+XGB,XGBoost,AKI,No selected event,42
+XGB,XGBoost,AKI,AKI,1940
+XGB,XGBoost,AKI,Invasive ventilation,4
+XGB,XGBoost,AKI,Vasopressor,7
+XGB,XGBoost,Invasive ventilation,No selected event,33
+XGB,XGBoost,Invasive ventilation,AKI,107
+XGB,XGBoost,Invasive ventilation,Invasive ventilation,7
+XGB,XGBoost,Invasive ventilation,Vasopressor,1
+XGB,XGBoost,Vasopressor,No selected event,25
+XGB,XGBoost,Vasopressor,AKI,80
+XGB,XGBoost,Vasopressor,Invasive ventilation,2
+XGB,XGBoost,Vasopressor,Vasopressor,7
+STANDARD,Standard Transformer,No selected event,No selected event,90
+STANDARD,Standard Transformer,No selected event,AKI,378
+STANDARD,Standard Transformer,No selected event,Invasive ventilation,10
+STANDARD,Standard Transformer,No selected event,Vasopressor,2
+STANDARD,Standard Transformer,AKI,No selected event,41
+STANDARD,Standard Transformer,AKI,AKI,1949
+STANDARD,Standard Transformer,AKI,Invasive ventilation,2
+STANDARD,Standard Transformer,AKI,Vasopressor,1
+STANDARD,Standard Transformer,Invasive ventilation,No selected event,27
+STANDARD,Standard Transformer,Invasive ventilation,AKI,113
+STANDARD,Standard Transformer,Invasive ventilation,Invasive ventilation,7
+STANDARD,Standard Transformer,Invasive ventilation,Vasopressor,1
+STANDARD,Standard Transformer,Vasopressor,No selected event,28
+STANDARD,Standard Transformer,Vasopressor,AKI,79
+STANDARD,Standard Transformer,Vasopressor,Invasive ventilation,5
+STANDARD,Standard Transformer,Vasopressor,Vasopressor,2
+LOGISTIC,Pooled logistic regression,No selected event,No selected event,40
+LOGISTIC,Pooled logistic regression,No selected event,AKI,431
+LOGISTIC,Pooled logistic regression,No selected event,Invasive ventilation,7
+LOGISTIC,Pooled logistic regression,No selected event,Vasopressor,2
+LOGISTIC,Pooled logistic regression,AKI,No selected event,47
+LOGISTIC,Pooled logistic regression,AKI,AKI,1935
+LOGISTIC,Pooled logistic regression,AKI,Invasive ventilation,8
+LOGISTIC,Pooled logistic regression,AKI,Vasopressor,3
+LOGISTIC,Pooled logistic regression,Invasive ventilation,No selected event,20
+LOGISTIC,Pooled logistic regression,Invasive ventilation,AKI,116
+LOGISTIC,Pooled logistic regression,Invasive ventilation,Invasive ventilation,12
+LOGISTIC,Pooled logistic regression,Invasive ventilation,Vasopressor,0
+LOGISTIC,Pooled logistic regression,Vasopressor,No selected event,14
+LOGISTIC,Pooled logistic regression,Vasopressor,AKI,90
+LOGISTIC,Pooled logistic regression,Vasopressor,Invasive ventilation,3
+LOGISTIC,Pooled logistic regression,Vasopressor,Vasopressor,7
+B03,STraTS,No selected event,No selected event,72
+B03,STraTS,No selected event,AKI,385
+B03,STraTS,No selected event,Invasive ventilation,19
+B03,STraTS,No selected event,Vasopressor,4
+B03,STraTS,AKI,No selected event,40
+B03,STraTS,AKI,AKI,1943
+B03,STraTS,AKI,Invasive ventilation,9
+B03,STraTS,AKI,Vasopressor,1
+B03,STraTS,Invasive ventilation,No selected event,22
+B03,STraTS,Invasive ventilation,AKI,106
+B03,STraTS,Invasive ventilation,Invasive ventilation,18
+B03,STraTS,Invasive ventilation,Vasopressor,2
+B03,STraTS,Vasopressor,No selected event,27
+B03,STraTS,Vasopressor,AKI,76
+B03,STraTS,Vasopressor,Invasive ventilation,5
+B03,STraTS,Vasopressor,Vasopressor,6
+B02-B,Fine-tuned pretrained MOMENT,No selected event,No selected event,97
+B02-B,Fine-tuned pretrained MOMENT,No selected event,AKI,370
+B02-B,Fine-tuned pretrained MOMENT,No selected event,Invasive ventilation,13
+B02-B,Fine-tuned pretrained MOMENT,No selected event,Vasopressor,0
+B02-B,Fine-tuned pretrained MOMENT,AKI,No selected event,67
+B02-B,Fine-tuned pretrained MOMENT,AKI,AKI,1912
+B02-B,Fine-tuned pretrained MOMENT,AKI,Invasive ventilation,10
+B02-B,Fine-tuned pretrained MOMENT,AKI,Vasopressor,4
+B02-B,Fine-tuned pretrained MOMENT,Invasive ventilation,No selected event,32
+B02-B,Fine-tuned pretrained MOMENT,Invasive ventilation,AKI,100
+B02-B,Fine-tuned pretrained MOMENT,Invasive ventilation,Invasive ventilation,16
+B02-B,Fine-tuned pretrained MOMENT,Invasive ventilation,Vasopressor,0
+B02-B,Fine-tuned pretrained MOMENT,Vasopressor,No selected event,22
+B02-B,Fine-tuned pretrained MOMENT,Vasopressor,AKI,86
+B02-B,Fine-tuned pretrained MOMENT,Vasopressor,Invasive ventilation,5
+B02-B,Fine-tuned pretrained MOMENT,Vasopressor,Vasopressor,1
+B02-C,Random-initialized MOMENT,No selected event,No selected event,149
+B02-C,Random-initialized MOMENT,No selected event,AKI,299
+B02-C,Random-initialized MOMENT,No selected event,Invasive ventilation,7
+B02-C,Random-initialized MOMENT,No selected event,Vasopressor,25
+B02-C,Random-initialized MOMENT,AKI,No selected event,205
+B02-C,Random-initialized MOMENT,AKI,AKI,1724
+B02-C,Random-initialized MOMENT,AKI,Invasive ventilation,21
+B02-C,Random-initialized MOMENT,AKI,Vasopressor,43
+B02-C,Random-initialized MOMENT,Invasive ventilation,No selected event,41
+B02-C,Random-initialized MOMENT,Invasive ventilation,AKI,88
+B02-C,Random-initialized MOMENT,Invasive ventilation,Invasive ventilation,14
+B02-C,Random-initialized MOMENT,Invasive ventilation,Vasopressor,5
+B02-C,Random-initialized MOMENT,Vasopressor,No selected event,32
+B02-C,Random-initialized MOMENT,Vasopressor,AKI,63
+B02-C,Random-initialized MOMENT,Vasopressor,Invasive ventilation,3
+B02-C,Random-initialized MOMENT,Vasopressor,Vasopressor,16
+B02-A,Frozen pretrained MOMENT,No selected event,No selected event,49
+B02-A,Frozen pretrained MOMENT,No selected event,AKI,426
+B02-A,Frozen pretrained MOMENT,No selected event,Invasive ventilation,4
+B02-A,Frozen pretrained MOMENT,No selected event,Vasopressor,1
+B02-A,Frozen pretrained MOMENT,AKI,No selected event,33
+B02-A,Frozen pretrained MOMENT,AKI,AKI,1960
+B02-A,Frozen pretrained MOMENT,AKI,Invasive ventilation,0
+B02-A,Frozen pretrained MOMENT,AKI,Vasopressor,0
+B02-A,Frozen pretrained MOMENT,Invasive ventilation,No selected event,15
+B02-A,Frozen pretrained MOMENT,Invasive ventilation,AKI,129
+B02-A,Frozen pretrained MOMENT,Invasive ventilation,Invasive ventilation,4
+B02-A,Frozen pretrained MOMENT,Invasive ventilation,Vasopressor,0
+B02-A,Frozen pretrained MOMENT,Vasopressor,No selected event,11
+B02-A,Frozen pretrained MOMENT,Vasopressor,AKI,102
+B02-A,Frozen pretrained MOMENT,Vasopressor,Invasive ventilation,0
+B02-A,Frozen pretrained MOMENT,Vasopressor,Vasopressor,1

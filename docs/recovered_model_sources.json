@@ -1,0 +1,42 @@
+[
+  {
+    "path": "src/models/standard_matched_transformer.py",
+    "source": "16_transformer_xai_extension/03_baseline_transformers/CELL_018_standard_transformer/standard_matched_transformer.py",
+    "sha256": "212684d11ab9e4d34a025f8d19edc34eb67f7a20016beb70b53b95ad960f7aa3"
+  },
+  {
+    "path": "src/models/matched_strats.py",
+    "source": "MIMIC_A100_Training_Outputs/CELL_028_STRATS_implementation/matched_strats.py",
+    "sha256": "02065230808b26968869fffc5b0cda9b0696c06cce227bfc284ec1d0d3dcc96b"
+  },
+  {
+    "path": "historical_experiments/models/correction_event_lstm_recovered.py",
+    "source": "06_model_interpretability/CELL_064B_event_lstm_interpretation/correction_event_lstm_recovered.py",
+    "sha256": "056cfa48f0ecff54fd87eb6b1dddc58c0020bc7c37945c6f1bf49115c01c9fbe"
+  },
+  {
+    "path": "historical_experiments/models/v2_style_unmasked_mlp.py",
+    "source": "MIMIC_IV_Colab_Project/reports/paper_final/corrective_development_20261027T173952_080332Z/matched_baseline_contract_R229_20261031T203810_368811Z/v2_style_mlp_refit_v1/v2_style_unmasked_mlp.py",
+    "sha256": "1eb2873b568f5b86b7ad97e3eac47b6c861aa3054cd9d14cac6762d818739ca7"
+  },
+  {
+    "path": "recovered_training_sources/v4_bf16_training_engine.py",
+    "source": "MIMIC_A100_Training_Outputs/07_V4_transformer_improvement/CELL_035_039_loss_screening/v4_bf16_training_engine.py",
+    "sha256": "6a1eb6d795d301c4700d7c32eb576c093bf1f0cf495acac02875413baf6d3f84"
+  },
+  {
+    "path": "recovered_training_sources/original_training_engine.py",
+    "source": "MIMIC_A100_Training_Outputs/07_V4_transformer_improvement/CELL_031_protocol/original_training_engine.py",
+    "sha256": "6ef81d7bad81d8be465c6cf07250005003a41f6f49b7321e8b25b660b7a29a5a"
+  },
+  {
+    "path": "recovered_training_sources/strats_training_engine.py",
+    "source": "MIMIC_A100_Training_Outputs/CELL_028_STRATS_implementation/strats_training_engine.py",
+    "sha256": "a8231b17c75a4d9c59e2ea296b3ef2e4da7724520ce7e5f6c44545891b1a1c2e"
+  },
+  {
+    "path": "recovered_training_sources/verified_pooled_reconstruction.py",
+    "source": "MIMIC_A100_Training_Outputs/08_final_evaluation/CELL_072_matched_comparison/verified_pooled_reconstruction.py",
+    "sha256": "37affd22fdbd73190cb870b791407fc7cb399b3e3dd5164e6928cefa2e847f33"
+  }
+]

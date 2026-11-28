@@ -1,0 +1,40 @@
+{
+  "moment": {
+    "source_archive_member": "paper2_complete_test_extension/cell79_recovery/exact_moment_functions.json",
+    "source_sha256": "8dec16b2ee415a69619d3854d6bfa873a62970edc105316bd8e033879bd3bd5e",
+    "functions": [
+      {
+        "name": "construct_clinical_grid",
+        "cell_index": 29
+      },
+      {
+        "name": "prepare_moment_input",
+        "cell_index": 29
+      },
+      {
+        "name": "extract_moment_representation",
+        "cell_index": 32
+      },
+      {
+        "name": "FrozenMOMENTClassifier",
+        "cell_index": 33
+      },
+      {
+        "name": "make_moment_model",
+        "cell_index": 34
+      },
+      {
+        "name": "full_moment_forward",
+        "cell_index": 35
+      },
+      {
+        "name": "evaluate_full_moment",
+        "cell_index": 35
+      }
+    ]
+  },
+  "logistic": {
+    "source_archive_member": "MIMIC_IV_Colab_Project/reports/paper_final/corrective_development_20261027T173952_080332Z/pooled_logistic_development_20261027T195128_893502Z/baseline_manifest.json",
+    "source_sha256": "a34ac74b494500b7649cad9077ef9545561b92adaa102c2902df5d5f593f62f1"
+  }
+}

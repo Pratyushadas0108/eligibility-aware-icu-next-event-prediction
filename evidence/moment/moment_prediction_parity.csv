@@ -1,0 +1,13 @@
+model_id,seed,status,membership_pass,exact_order_pass,label_alignment_pass,exact_array_match,probability_tolerance_pass,max_absolute_probability_difference,mean_absolute_probability_difference,top1_agreement,all_seven_metrics_match
+B02-A,2026,EXACT_PASS,True,True,True,True,True,0.0,0.0,1.0,True
+B02-A,2027,EXACT_PASS,True,True,True,True,True,0.0,0.0,1.0,True
+B02-A,2028,EXACT_PASS,True,True,True,True,True,0.0,0.0,1.0,True
+B02-A,,NUMERICAL_PASS,True,True,True,False,True,7.947285973752827e-08,7.432501271569446e-09,1.0,True
+B02-B,2026,EXACT_PASS,True,True,True,True,True,0.0,0.0,1.0,True
+B02-B,2027,EXACT_PASS,True,True,True,True,True,0.0,0.0,1.0,True
+B02-B,2028,EXACT_PASS,True,True,True,True,True,0.0,0.0,1.0,True
+B02-B,,NUMERICAL_PASS,True,True,True,False,True,7.947285973752827e-08,7.952889699784609e-09,1.0,True
+B02-C,2026,EXACT_PASS,True,True,True,True,True,0.0,0.0,1.0,True
+B02-C,2027,EXACT_PASS,True,True,True,True,True,0.0,0.0,1.0,True
+B02-C,2028,EXACT_PASS,True,True,True,True,True,0.0,0.0,1.0,True
+B02-C,,NUMERICAL_PASS,True,True,True,False,True,7.947285973752827e-08,8.074907082422041e-09,1.0,True

@@ -1,0 +1,18 @@
+{
+  "explained_outcome": "Invasive ventilation",
+  "method": "Absolute Gradient x Input at embedding and continuous projection outputs",
+  "target": "Selected class logit",
+  "seed_aggregation": "Mean across three seeds",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "events_explained": 22,
+  "unique_features": 9,
+  "maximum_probability_difference": 7.450580596923828e-08,
+  "prediction_replay_pass": true,
+  "synthetic_input": true,
+  "causal_interpretation": false,
+  "training_executed": false
+}

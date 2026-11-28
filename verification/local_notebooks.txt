@@ -1,0 +1,3 @@
+01_evidence_and_synthetic_checks.ipynb PASS (synthetic evidence checks)
+02_authorized_v4_inference.ipynb PASS (readiness only if authorized artifacts absent)
+03_authorized_nine_model_comparison.ipynb PASS (readiness only if authorized artifacts absent)

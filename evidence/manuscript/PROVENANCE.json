@@ -1,0 +1,78 @@
+{
+  "archive": "BMC_FINAL_EXPANDED_MANUSCRIPT_EVIDENCE_PRIVATE.zip",
+  "selected_members": [
+    {
+      "member": "01_verified_precision_recall/Figure_05_nine_model_precision_recall.pdf",
+      "sha256": "da788c0f7e3bee1daff9ac87d18e6f0c92362f55251c8c32fe1aad8318289c9d"
+    },
+    {
+      "member": "01_verified_precision_recall/Figure_05_nine_model_precision_recall.svg",
+      "sha256": "2131b8c13111337aa29f6497f589e64cbe218afbefb2e7d3944fca5346ab57e8"
+    },
+    {
+      "member": "01_verified_precision_recall/Figure_05_nine_model_precision_recall_600dpi.png",
+      "sha256": "0a956d4d8a29bcd06564fd645ac210dbd12fe09f3ff1414d0cd7e699bb5f9d42"
+    },
+    {
+      "member": "01_verified_precision_recall/nine_model_pr_coordinates.csv",
+      "sha256": "eff7ebf8be325792c917aac247eecc491b54b3d7d2cc88d9da6d8d1350b2cb7d"
+    },
+    {
+      "member": "01_verified_precision_recall/nine_model_source_verification.csv",
+      "sha256": "5fbe3f0e56e764aa89562942718626c7710968c3f34472199111f966f9748847"
+    },
+    {
+      "member": "01_verified_precision_recall/nine_model_verified_ap.csv",
+      "sha256": "75bd8972431f9986f362de5ec65ecdeb60b2de9d43eae736c16c80f2918d3574"
+    },
+    {
+      "member": "01_verified_precision_recall/nine_model_verified_class_ap.csv",
+      "sha256": "0b692ca96349a467abf5e963c55c668d00ca8d786e96e5472094c45e0a5b04f1"
+    },
+    {
+      "member": "01_verified_precision_recall/pr_generation_metadata.json",
+      "sha256": "66f721f9d3bce5aaebc159cad4466925b3f3e7b57ef12ec6c491270313bd5c5d"
+    },
+    {
+      "member": "02_final_aggregate_evidence/993cf212dc58_confirmation_ensemble_results.csv",
+      "sha256": "993cf212dc58d11bada1a45b5d0947efa4ae4f0e859c877c5fe8493c6a33c28a"
+    },
+    {
+      "member": "02_final_aggregate_evidence/c8996dfc4d29_fair_masked_model_comparison.csv",
+      "sha256": "c8996dfc4d2935c175ed25fc71e4a1453638164966475968330270b6896429b3"
+    },
+    {
+      "member": "02_final_aggregate_evidence/1c8edc6d5c55_manuscript_interpretability_evidence.json",
+      "sha256": "1c8edc6d5c558820b1dceb1da9be1e37d9ea12c50e48d64634e4eea091634444"
+    },
+    {
+      "member": "02_final_aggregate_evidence/9f303a3ad112_v4_component_perturbation_evidence.csv",
+      "sha256": "9f303a3ad112c03ca0a029569fe5680187bbdaa3e926f62834ec0fc40bdfb31d"
+    },
+    {
+      "member": "02_final_aggregate_evidence/6ea2040b24a8_all_seed_test_metrics.csv",
+      "sha256": "6ea2040b24a890a23194286aca4c01f11bd34299e05700997e854ac3cdc5a739"
+    },
+    {
+      "member": "02_final_aggregate_evidence/04f6f9d09153_nine_model_confidence_intervals.csv",
+      "sha256": "04f6f9d09153fbc751c18496ba965c19e07fdc706f0f655c25aa33bae73aa172"
+    },
+    {
+      "member": "02_final_aggregate_evidence/59438c75e278_nine_model_confusion_matrices.csv",
+      "sha256": "59438c75e278b2265f3204f28d5056ffdd7adfb533e9d2e6654ca2b090fdf340"
+    },
+    {
+      "member": "02_final_aggregate_evidence/f4560049b311_nine_model_per_class_metrics.csv",
+      "sha256": "f4560049b311b4bdf40107d2d901ece45c280a939040da047aa4ef2261d5fcb4"
+    },
+    {
+      "member": "02_final_aggregate_evidence/bb98f3d94f21_nine_model_test_metrics.csv",
+      "sha256": "bb98f3d94f210d5ce4dc3a97bd7a9508a133d45472c30a07771485e410520ff9"
+    },
+    {
+      "member": "02_final_aggregate_evidence/e825fd418ed4_v4_paired_macro_ap_comparisons.csv",
+      "sha256": "e825fd418ed4f73f74254361f3cdb13b3eeba91da961bc737c665e4a1327c311"
+    }
+  ],
+  "release_review_required": true
+}

@@ -1,0 +1,120 @@
+{
+  "class_order": [
+    "No selected event",
+    "AKI",
+    "Invasive ventilation",
+    "Vasopressor"
+  ],
+  "synthetic_input": true,
+  "models": {
+    "Original Transformer": {
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "checkpoint_records": [
+        {
+          "seed": 2026,
+          "checkpoint_sha256": "02ce6fca304642c3e923c7cf9e8f2c9467c5a3c5eb6c0f0af53e6b4ff40afc58",
+          "parameters": 355844,
+          "strict_loading": true
+        },
+        {
+          "seed": 2027,
+          "checkpoint_sha256": "6d444963c41d898c42217c67e84320cb7262470e16bf3d4d809f42ade1a050e5",
+          "parameters": 355844,
+          "strict_loading": true
+        },
+        {
+          "seed": 2028,
+          "checkpoint_sha256": "637b86c89d6d70b9165f515c8520917a7c266b9097c0ae4591f80c38cb3a6906",
+          "parameters": 355844,
+          "strict_loading": true
+        }
+      ],
+      "seed_probabilities": [
+        [
+          0.5162043571472168,
+          0.00372297503054142,
+          0.33271029591560364,
+          0.1473623663187027
+        ],
+        [
+          0.4267958402633667,
+          0.271309494972229,
+          0.23178113996982574,
+          0.07011353224515915
+        ],
+        [
+          0.5651805400848389,
+          0.02066016010940075,
+          0.3376258313655853,
+          0.07653351128101349
+        ]
+      ],
+      "ensemble_probabilities": [
+        0.5027269124984741,
+        0.0985642100373904,
+        0.30070575575033825,
+        0.09800313661495845
+      ]
+    },
+    "Standard Transformer": {
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "checkpoint_records": [
+        {
+          "seed": 2026,
+          "checkpoint_sha256": "6585fc09c36351bf2b442629b363a91c52de2ef4c63b1c114484c1a678d9fc6e",
+          "parameters": 300164,
+          "strict_loading": true
+        },
+        {
+          "seed": 2027,
+          "checkpoint_sha256": "0c16d4dbd3d40ca9b8bcc1ae82ca46253d058b1e82beb3a848ea4a27552e4243",
+          "parameters": 300164,
+          "strict_loading": true
+        },
+        {
+          "seed": 2028,
+          "checkpoint_sha256": "c21e055bd7a41af8807395028a3ef3b55dbf699d77a51846a770d2b26317d2f9",
+          "parameters": 300164,
+          "strict_loading": true
+        }
+      ],
+      "seed_probabilities": [
+        [
+          0.5843784809112549,
+          0.0035695333499461412,
+          0.2701997756958008,
+          0.1418522447347641
+        ],
+        [
+          0.6660504937171936,
+          0.1172272264957428,
+          0.16192194819450378,
+          0.05480041354894638
+        ],
+        [
+          0.7116524577140808,
+          0.003044071141630411,
+          0.09474717080593109,
+          0.1905563324689865
+        ]
+      ],
+      "ensemble_probabilities": [
+        0.6540271441141764,
+        0.041280276995773114,
+        0.1756229648987452,
+        0.12906966358423233
+      ]
+    }
+  },
+  "errors": {},
+  "training_executed": false,
+  "all_models_pass": true
+}

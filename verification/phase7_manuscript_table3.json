@@ -1,0 +1,17 @@
+{
+  "source": "main.pdf, Table 3",
+  "models": [
+    "V4",
+    "ORIGINAL",
+    "XGB",
+    "B03",
+    "STANDARD",
+    "B02-B",
+    "LOGISTIC",
+    "B02-C",
+    "B02-A"
+  ],
+  "aggregate_metrics_matched": 63,
+  "confidence_interval_endpoints_matched": 18,
+  "all_pass": true
+}

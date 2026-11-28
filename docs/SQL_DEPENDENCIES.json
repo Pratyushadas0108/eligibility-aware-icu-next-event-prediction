@@ -1,0 +1,196 @@
+{
+  "producers": {
+    "approved_cohort_multisnapshot_v2": [
+      "sql/01_cohort/01_cohort_and_splits.sql"
+    ],
+    "patient_splits_multisnapshot_v2": [
+      "sql/01_cohort/01_cohort_and_splits.sql"
+    ],
+    "prediction_snapshots_multilabel_v2": [
+      "sql/01_cohort/01_cohort_and_splits.sql"
+    ],
+    "cohort_selection_audit_v2": [
+      "sql/01_cohort/01_cohort_and_splits.sql"
+    ],
+    "aki_evidence_multisnapshot_v2": [
+      "sql/02_outcomes/05a_clinical_evidence.sql"
+    ],
+    "ventilation_evidence_multisnapshot_v2": [
+      "sql/02_outcomes/05a_clinical_evidence.sql"
+    ],
+    "vasoactive_evidence_multisnapshot_v2": [
+      "sql/02_outcomes/05a_clinical_evidence.sql"
+    ],
+    "multilabel_outcomes_multisnapshot_v2": [
+      "sql/02_outcomes/05b_original_multilabel_targets.sql"
+    ],
+    "multilabel_outcomes_multisnapshot_v2_1": [
+      "sql/02_outcomes/07a_final_masks.sql"
+    ],
+    "temporal_dataset_hourly_multilabel_v2": [
+      "sql/04_predictors/00_hourly_assembly.sql"
+    ],
+    "temporal_event_sequence_multilabel_v2": [
+      "sql/04_predictors/04_irregular_events.sql"
+    ],
+    "laboratory_events_multisnapshot_v2_1": [
+      "sql/04_predictors/06b_laboratory_correction.sql"
+    ],
+    "hourly_laboratory_multilabel_v2_1": [
+      "sql/04_predictors/06b_laboratory_correction.sql"
+    ],
+    "laboratory_events_multisnapshot_v2": [
+      "sql/04_predictors/06b_laboratory_extraction.sql"
+    ],
+    "hourly_laboratory_multilabel_v2": [
+      "sql/04_predictors/06b_laboratory_extraction.sql"
+    ],
+    "model30k_multicutoff_selection_v1": [
+      "sql/05_snapshots/02_outcome_enriched_sampling.sql"
+    ],
+    "model30k_multicutoff_targets_v1": [
+      "sql/05_snapshots/02_outcome_enriched_sampling.sql"
+    ],
+    "model30k_multicutoff_hourly_v1": [
+      "sql/05_snapshots/02_outcome_enriched_sampling.sql"
+    ],
+    "model30k_multicutoff_audit_v1": [
+      "sql/05_snapshots/02_outcome_enriched_sampling.sql"
+    ],
+    "feature_dictionary_multisnapshot_v2": [
+      "sql/06_validation/08_final_dataset_audit.sql"
+    ],
+    "treatment_decisions_multisnapshot_v2": [
+      "sql/06_validation/08_final_dataset_audit.sql"
+    ],
+    "clinical_review_sample_multisnapshot_v2": [
+      "sql/06_validation/08_final_dataset_audit.sql"
+    ],
+    "multisnapshot_comparison_v2": [
+      "sql/06_validation/08_final_dataset_audit.sql"
+    ],
+    "final_dataset_audit_multisnapshot_v2": [
+      "sql/06_validation/08_final_dataset_audit.sql"
+    ],
+    "dense_model_export_multisnapshot_v2": [
+      "sql/04_predictors/01_dense_export.sql (existing repository)"
+    ],
+    "model30k_maxevent_hourly_approved_12h_v1": [
+      "sql/04_predictors/02_hourly_approved_12h.sql (existing repository)"
+    ],
+    "model30k_maxevent_selection_12h_v1": [
+      "sql/05_snapshots/01_historical_12h_selection.sql (existing repository)"
+    ],
+    "model30k_multicutoff_irregular_events_v1": [
+      "sql/05_snapshots/03_multicutoff_irregular_events.sql (existing repository)"
+    ],
+    "hourly_grid_multilabel_v2": [
+      "sql/04_predictors/06a_hourly_grid_and_vitals.sql"
+    ],
+    "hourly_vitals_multilabel_v2": [
+      "sql/04_predictors/06a_hourly_grid_and_vitals.sql"
+    ],
+    "hourly_clinical_support_multilabel_v2": [
+      "sql/04_predictors/06c_hourly_clinical_support.sql"
+    ]
+  },
+  "references": {
+    "sql/01_cohort/01_cohort_and_splits.sql": [
+      "INFORMATION_SCHEMA",
+      "approved_cohort_multisnapshot_v2",
+      "cohort_selection_audit_v2",
+      "patient_splits_multisnapshot_v2",
+      "prediction_snapshots_multilabel_v2"
+    ],
+    "sql/02_outcomes/05a_clinical_evidence.sql": [
+      "INFORMATION_SCHEMA",
+      "aki_evidence_multisnapshot_v2",
+      "approved_cohort_multisnapshot_v2",
+      "vasoactive_evidence_multisnapshot_v2",
+      "ventilation_evidence_multisnapshot_v2"
+    ],
+    "sql/02_outcomes/05b_original_multilabel_targets.sql": [
+      "INFORMATION_SCHEMA",
+      "aki_evidence_multisnapshot_v2",
+      "multilabel_outcomes_multisnapshot_v2",
+      "prediction_snapshots_multilabel_v2",
+      "vasoactive_evidence_multisnapshot_v2",
+      "ventilation_evidence_multisnapshot_v2"
+    ],
+    "sql/02_outcomes/07a_final_masks.sql": [
+      "INFORMATION_SCHEMA",
+      "aki_evidence_multisnapshot_v2",
+      "multilabel_outcomes_multisnapshot_v2",
+      "multilabel_outcomes_multisnapshot_v2_1"
+    ],
+    "sql/04_predictors/00_hourly_assembly.sql": [
+      "INFORMATION_SCHEMA",
+      "__TABLES__",
+      "approved_cohort_multisnapshot_v2",
+      "hourly_clinical_support_multilabel_v2",
+      "hourly_grid_multilabel_v2",
+      "hourly_laboratory_multilabel_v2_1",
+      "hourly_vitals_multilabel_v2",
+      "laboratory_events_multisnapshot_v2_1",
+      "multilabel_outcomes_multisnapshot_v2",
+      "temporal_dataset_hourly_multilabel_v2"
+    ],
+    "sql/04_predictors/04_irregular_events.sql": [
+      "INFORMATION_SCHEMA",
+      "__TABLES__",
+      "laboratory_events_multisnapshot_v2_1",
+      "prediction_snapshots_multilabel_v2",
+      "temporal_event_sequence_multilabel_v2",
+      "vasoactive_evidence_multisnapshot_v2",
+      "ventilation_evidence_multisnapshot_v2"
+    ],
+    "sql/04_predictors/06b_laboratory_correction.sql": [
+      "INFORMATION_SCHEMA",
+      "hourly_grid_multilabel_v2",
+      "hourly_laboratory_multilabel_v2_1",
+      "laboratory_events_multisnapshot_v2",
+      "laboratory_events_multisnapshot_v2_1",
+      "prediction_snapshots_multilabel_v2"
+    ],
+    "sql/04_predictors/06b_laboratory_extraction.sql": [
+      "INFORMATION_SCHEMA",
+      "hourly_grid_multilabel_v2",
+      "hourly_laboratory_multilabel_v2",
+      "laboratory_events_multisnapshot_v2",
+      "prediction_snapshots_multilabel_v2"
+    ],
+    "sql/05_snapshots/02_outcome_enriched_sampling.sql": [
+      "INFORMATION_SCHEMA",
+      "dense_model_export_multisnapshot_v2",
+      "model30k_multicutoff_audit_v1",
+      "model30k_multicutoff_hourly_v1",
+      "model30k_multicutoff_selection_v1",
+      "model30k_multicutoff_targets_v1",
+      "multilabel_outcomes_multisnapshot_v2_1"
+    ],
+    "sql/06_validation/08_final_dataset_audit.sql": [
+      "INFORMATION_SCHEMA",
+      "clinical_review_sample_multisnapshot_v2",
+      "feature_dictionary_multisnapshot_v2",
+      "final_dataset_audit_multisnapshot_v2",
+      "multilabel_outcomes_multisnapshot_v2_1",
+      "multisnapshot_comparison_v2",
+      "temporal_dataset_hourly_multilabel_v2",
+      "temporal_event_sequence_multilabel_v2",
+      "treatment_decisions_multisnapshot_v2"
+    ],
+    "sql/04_predictors/06a_hourly_grid_and_vitals.sql": [
+      "prediction_snapshots_multilabel_v2",
+      "hourly_grid_multilabel_v2",
+      "hourly_vitals_multilabel_v2"
+    ],
+    "sql/04_predictors/06c_hourly_clinical_support.sql": [
+      "prediction_snapshots_multilabel_v2",
+      "hourly_grid_multilabel_v2",
+      "ventilation_evidence_multisnapshot_v2",
+      "vasoactive_evidence_multisnapshot_v2",
+      "hourly_clinical_support_multilabel_v2"
+    ]
+  },
+  "unresolved_or_external": []
+}

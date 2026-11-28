@@ -1,0 +1,33 @@
+{
+  "experiment_id": "B01",
+  "model_description": {
+    "architecture": "StandardMatchedTransformer",
+    "initialization": "From scratch",
+    "position_encoding": "Fixed sinusoidal",
+    "categorical_representation": "One-hot",
+    "input_fields": 14,
+    "model_dimension": 128,
+    "encoder_layers": 2,
+    "attention_heads": 4,
+    "trainable_parameters": 300164,
+    "candidate_mask": false
+  },
+  "use_pooled": false,
+  "loss_name": "unweighted_ce",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "max_epochs": 30,
+  "patience": 6,
+  "gradient_clip": 1.0,
+  "mixed_precision": false,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "evaluation": "Exploratory development",
+  "test_used": false,
+  "architecture_source_sha256": "212684d11ab9e4d34a025f8d19edc34eb67f7a20016beb70b53b95ad960f7aa3",
+  "training_engine_sha256": "6ef81d7bad81d8be465c6cf07250005003a41f6f49b7321e8b25b660b7a29a5a"
+}

@@ -1,0 +1,18 @@
+{
+  "README.md": {
+    "sha256": "88f768d6843e78cf149361740aab43d7432362261c3850859fca03b527fae113",
+    "size_bytes": 1818
+  },
+  "moment_prediction_parity.csv": {
+    "sha256": "8f628d1c2a452db7806629d516d3242e147ce6db31d0f2c1c29ea0fb357d6268",
+    "size_bytes": 1124
+  },
+  "moment_reproduced_test_metrics.csv": {
+    "sha256": "86aa05298b13fd17c269ec099d34691878876c01423cbfc85c86593c52090130",
+    "size_bytes": 617
+  },
+  "moment_reproducibility_summary.json": {
+    "sha256": "2ac52bd6b432f901b5266dd0e28189cc9efb794c74fe4e86bb3ca68d3984005e",
+    "size_bytes": 33982
+  }
+}

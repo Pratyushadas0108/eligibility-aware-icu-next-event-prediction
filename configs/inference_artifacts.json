@@ -1,0 +1,128 @@
+{
+  "vocabulary_sha256": "a7ab2afdc564f5731bb2603e7de2920a705b4f66489b9f214e94d9097993f341",
+  "normalization_sha256": "d54f15248b9d1fc58b565a0a7a7202ba4b592388a9e355938d6ff4d28d019fc5",
+  "v4_checkpoints": {
+    "2026": "1c426ab5a8aad8f54747249248d718f575067d9ebb658050f88e0f84077f2f4f",
+    "2027": "f82a58f9e2f5e5fbf337531f4688baaaa2c91c0afdc3ac788129bb92269a0010",
+    "2028": "0cad07e957bc4c54f49b194307499eee1d7431610cf80ad1f6d243f46e4bdf01"
+  },
+  "moment_feature_ids": [
+    5,
+    7,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    63,
+    70,
+    71,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    88,
+    89,
+    90,
+    92,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101
+  ],
+  "transformer_checkpoints": {
+    "Original Transformer": {
+      "2026": "02ce6fca304642c3e923c7cf9e8f2c9467c5a3c5eb6c0f0af53e6b4ff40afc58",
+      "2027": "6d444963c41d898c42217c67e84320cb7262470e16bf3d4d809f42ade1a050e5",
+      "2028": "637b86c89d6d70b9165f515c8520917a7c266b9097c0ae4591f80c38cb3a6906"
+    },
+    "Standard Transformer": {
+      "2026": "6585fc09c36351bf2b442629b363a91c52de2ef4c63b1c114484c1a678d9fc6e",
+      "2027": "0c16d4dbd3d40ca9b8bcc1ae82ca46253d058b1e82beb3a848ea4a27552e4243",
+      "2028": "c21e055bd7a41af8807395028a3ef3b55dbf699d77a51846a770d2b26317d2f9"
+    }
+  },
+  "strats_checkpoints": {
+    "2026": "590bd379b1d545d447fa44ecf589e3484cad991f2f390004aa07141b11fc78cc",
+    "2027": "16376d7f28883f3e991734a2a20607ab4f9f0464604fae83dbdfb5f9d3f30251",
+    "2028": "bb37fb027083c9d082dc027784e4f914688a803b0befae2e9fd8726d1f08a47f"
+  },
+  "strats_dictionary_sha256": "ca9bc5a048c1fc3359ca9bfa9c2fe5e9659956f1e7686e73684869f275687be3",
+  "logistic_sha256": "fb7cf46b4800236b93ea8fa65d0b9c38644b8a92d672cec14b6f9f8fec1ea80c",
+  "scaler_sha256": "18e779b7d838205b707b079aafdda14a950e5d924fd8a71c2ae85d3f3399f061",
+  "xgboost_checkpoints": {
+    "2026": "80b215a4d2f45809024ddb82b9e685f2eb87b095beba3cf595eedcdd5c1bfcb4",
+    "2027": "b3152b078f7f6aa07f34645fa7192718a5d523f872fdde52ebac538230697c8d",
+    "2028": "24c78ef16a94438547276af92b83bfd73baa3cf4af7dcacdc4dad095443292d3"
+  },
+  "moment_checkpoints": {
+    "B02-A": {
+      "2026": "d79d8f84b515702e3cb4fd4f95065842fa8b018f07b36d8e7a0214f2678e0216",
+      "2027": "a9ed862807a00ba27774b520bf21ca15605cd28a146631c9ed47454bd364d829",
+      "2028": "bba3408fb6f3f8221d9054ed2d5c12decdcc7003cadf2c2069c78c118ceb50b2"
+    },
+    "B02-B": {
+      "2026": "7ff1a71aa919499c61b4f47d922f1f2da5d601ffbfa6d2fefbfd0615807560bb",
+      "2027": "4fc318189886a0dc8cf54b2161ed8564f611c0bbe1565dd6c8f3366bea02f17b",
+      "2028": "3212745d4d7e7627513bf25395803e0074278412efdfc11068b350f1190cafc7"
+    },
+    "B02-C": {
+      "2026": "2a6ff91877c1c1c8ab6f494abcb6c9b9202bf8acb4574cb13c96d8beeb91ce71",
+      "2027": "c72625a81e3e58c4d43cb287ac26d36e917892c749ace7fa5c8dd9db728b9a40",
+      "2028": "8f537d77bf666a5f6cacedbef42fa86124ae2b9496e566759227b852a11c3936"
+    }
+  },
+  "moment_backbone_sha256": "785e6c6f57ffa7cac7e2a1fff6369618d49f2f441563ddea76c866231e5aa877",
+  "moment_revision": "411e288267f82cce86296dbe4d6c8bc533cc162f"
+}

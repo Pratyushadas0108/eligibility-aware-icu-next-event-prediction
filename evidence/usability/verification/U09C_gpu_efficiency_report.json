@@ -1,0 +1,220 @@
+{
+  "device": "Tesla T4",
+  "torch_version": "2.14.1+cu130",
+  "precision": "FP32",
+  "models_restored": 3,
+  "predefined_cpu_gpu_tolerance": 1e-05,
+  "backend_parity_results": [
+    {
+      "backend": "original_default",
+      "seed_maximum_errors": [
+        2.658367156982422e-05,
+        2.2172927856445312e-05,
+        3.3602118492126465e-05
+      ],
+      "maximum_seed_error": 3.3602118492126465e-05,
+      "ensemble_maximum_error": 2.7174750963809835e-05,
+      "seed_top1_agreement": true,
+      "ensemble_top1_agreement": true,
+      "gpu_seed_probabilities": [
+        [
+          0.2696394920349121,
+          0.007017241790890694,
+          0.3299517035484314,
+          0.39339160919189453
+        ],
+        [
+          0.19082269072532654,
+          0.001723407069221139,
+          0.7330933809280396,
+          0.07436054944992065
+        ],
+        [
+          0.60845547914505,
+          0.009181289933621883,
+          0.24843738973140717,
+          0.13392587006092072
+        ]
+      ],
+      "gpu_ensemble_probabilities": [
+        0.3563058873017629,
+        0.005973979597911239,
+        0.43716082473595935,
+        0.20055934290091196
+      ],
+      "parity_pass": false
+    },
+    {
+      "backend": "strict_fp32",
+      "seed_maximum_errors": [
+        2.658367156982422e-05,
+        2.2172927856445312e-05,
+        3.3602118492126465e-05
+      ],
+      "maximum_seed_error": 3.3602118492126465e-05,
+      "ensemble_maximum_error": 2.7174750963809835e-05,
+      "seed_top1_agreement": true,
+      "ensemble_top1_agreement": true,
+      "gpu_seed_probabilities": [
+        [
+          0.2696394920349121,
+          0.007017241790890694,
+          0.3299517035484314,
+          0.39339160919189453
+        ],
+        [
+          0.19082269072532654,
+          0.001723407069221139,
+          0.7330933809280396,
+          0.07436054944992065
+        ],
+        [
+          0.60845547914505,
+          0.009181289933621883,
+          0.24843738973140717,
+          0.13392587006092072
+        ]
+      ],
+      "gpu_ensemble_probabilities": [
+        0.3563058873017629,
+        0.005973979597911239,
+        0.43716082473595935,
+        0.20055934290091196
+      ],
+      "parity_pass": false
+    },
+    {
+      "backend": "strict_fp32_no_fastpath",
+      "seed_maximum_errors": [
+        1.7881393432617188e-07,
+        5.960464477539063e-08,
+        2.384185791015625e-07
+      ],
+      "maximum_seed_error": 2.384185791015625e-07,
+      "ensemble_maximum_error": 1.1920928955078125e-07,
+      "seed_top1_agreement": true,
+      "ensemble_top1_agreement": true,
+      "gpu_seed_probabilities": [
+        [
+          0.26963740587234497,
+          0.007018404547125101,
+          0.32992589473724365,
+          0.3934183716773987
+        ],
+        [
+          0.19082680344581604,
+          0.0017234553815796971,
+          0.7330712676048279,
+          0.07437847554683685
+        ],
+        [
+          0.6084873080253601,
+          0.009182488545775414,
+          0.24840398132801056,
+          0.13392621278762817
+        ]
+      ],
+      "gpu_ensemble_probabilities": [
+        0.3563171724478404,
+        0.005974782824826737,
+        0.43713371455669403,
+        0.2005743533372879
+      ],
+      "parity_pass": true
+    },
+    {
+      "backend": "strict_fp32_math_attention",
+      "seed_maximum_errors": [
+        8.940696716308594e-08,
+        5.960464477539063e-08,
+        2.980232238769531e-07
+      ],
+      "maximum_seed_error": 2.980232238769531e-07,
+      "ensemble_maximum_error": 1.2914339703185007e-07,
+      "seed_top1_agreement": true,
+      "ensemble_top1_agreement": true,
+      "gpu_seed_probabilities": [
+        [
+          0.26963740587234497,
+          0.007018405012786388,
+          0.32992592453956604,
+          0.39341822266578674
+        ],
+        [
+          0.19082683324813843,
+          0.0017234553815796971,
+          0.7330712676048279,
+          0.07437847554683685
+        ],
+        [
+          0.6084872484207153,
+          0.009182492271065712,
+          0.24840392172336578,
+          0.13392624258995056
+        ]
+      ],
+      "gpu_ensemble_probabilities": [
+        0.3563171625137329,
+        0.005974784221810599,
+        0.43713370462258655,
+        0.20057431360085806
+      ],
+      "parity_pass": true
+    }
+  ],
+  "current_cpu_replay_maximum_error": 0.0,
+  "current_cpu_replay_pass": true,
+  "cpu_gpu_numerical_parity_verified": true,
+  "selected_benchmark_backend": "strict_fp32_no_fastpath",
+  "benchmarks": [
+    {
+      "case": "22_event_synthetic_case",
+      "backend": "strict_fp32_no_fastpath",
+      "event_count": 22,
+      "batch_size": 1,
+      "ensemble_models": 3,
+      "warmup_runs": 10,
+      "timed_runs": 50,
+      "mean_latency_ms": 20.607148999988567,
+      "median_latency_ms": 15.815798500170786,
+      "p95_latency_ms": 36.12507640013973,
+      "minimum_latency_ms": 12.770860000273387,
+      "maximum_latency_ms": 38.53874400010682,
+      "starting_allocated_mib": 22.923828125,
+      "peak_allocated_mib": 23.1875,
+      "peak_reserved_mib": 36.0,
+      "incremental_peak_allocated_mib": 0.263671875,
+      "maximum_repeatability_error": 0.0,
+      "repeatability_pass": true
+    },
+    {
+      "case": "512_event_synthetic_stress_test",
+      "backend": "strict_fp32_no_fastpath",
+      "event_count": 512,
+      "batch_size": 1,
+      "ensemble_models": 3,
+      "warmup_runs": 10,
+      "timed_runs": 50,
+      "mean_latency_ms": 27.9757175800205,
+      "median_latency_ms": 27.986109999801556,
+      "p95_latency_ms": 54.131559000120426,
+      "minimum_latency_ms": 13.398601000062627,
+      "maximum_latency_ms": 64.15902200023993,
+      "starting_allocated_mib": 22.923828125,
+      "peak_allocated_mib": 28.80322265625,
+      "peak_reserved_mib": 40.0,
+      "incremental_peak_allocated_mib": 5.87939453125,
+      "maximum_repeatability_error": 0.0,
+      "repeatability_pass": true
+    }
+  ],
+  "gpu_repeatability_pass": true,
+  "gpu_benchmark_completed": true,
+  "measurement_scope": "Three-seed ensemble forward inference; excludes raw preprocessing, model loading, eligibility masking and interpretation.",
+  "memory_scope": "PyTorch CUDA allocator memory, not total GPU process memory.",
+  "synthetic_inputs_only": true,
+  "training_executed": false,
+  "checkpoint_modified": false,
+  "tolerance_relaxed": false,
+  "patient_records_exported": false
+}

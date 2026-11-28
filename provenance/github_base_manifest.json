@@ -1,0 +1,216 @@
+{
+  "repository": "Pratyushadas0108/eligibility-aware-icu-next-event-prediction",
+  "ref": "main",
+  "reported_tree_id": "c2efd548b91fde9ca9019ecb71910ffe32f84858",
+  "files_verified": 26,
+  "records": [
+    {
+      "original_path": ".gitignore",
+      "original_blob_sha1": "e6f507a2f511f6e3e794c7a83cbb40ca76d1df6c",
+      "original_sha256": "88bd9610285e33be3a33420455d58117d939ff55ab7271d6318a50253ae00be1",
+      "preserved_path": "provenance/github_base/gitignore.original.txt",
+      "disposition": "archived_original_replaced",
+      "canonical_path": ".gitignore"
+    },
+    {
+      "original_path": "README.md",
+      "original_blob_sha1": "a69508921203d1c03f8ca2404647505f9487367a",
+      "original_sha256": "417295d943c4bed25dba2b9477a7df520a52997f33fd94f462d945a35c176e1c",
+      "preserved_path": "provenance/github_base/README.md",
+      "disposition": "archived_original_replaced",
+      "canonical_path": "README.md"
+    },
+    {
+      "original_path": "docs/PHASE3C_COHORT_LINEAGE.md",
+      "original_blob_sha1": "ff8a2310dd290e1c29abd681afa8ebcabaaec0f3",
+      "original_sha256": "ab8fe11b8cddfa23b37b7e41ebe5d68198052c5bd2b6238399492eecf7dfc3ea",
+      "preserved_path": "docs/PHASE3C_COHORT_LINEAGE.md",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "docs/PHASE3C_COHORT_LINEAGE.md"
+    },
+    {
+      "original_path": "docs/PHASE3D_PORTABLE_SQL.md",
+      "original_blob_sha1": "9db69fc43567bd7e2b215256f3e981d98b57cc76",
+      "original_sha256": "941185e95dbeb134bd5709f6530c9d28749017b5b2673ddbc9f2fd4b91e3ff9a",
+      "preserved_path": "docs/PHASE3D_PORTABLE_SQL.md",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "docs/PHASE3D_PORTABLE_SQL.md"
+    },
+    {
+      "original_path": "docs/PHASE3_DATA_PIPELINE.md",
+      "original_blob_sha1": "577225d90e97925af744823d61d752d5d808e26d",
+      "original_sha256": "693271818b9a7bb4473d5b80f97bc345f53b5e3235fb00e48cafc321c4001b6f",
+      "preserved_path": "docs/PHASE3_DATA_PIPELINE.md",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "docs/PHASE3_DATA_PIPELINE.md"
+    },
+    {
+      "original_path": "docs/PHASE3_HANDOFF.md",
+      "original_blob_sha1": "c8ae381b0c26f1aaccaf897ad6fb983d73cc3803",
+      "original_sha256": "1320dcd15374511d09356cb9ee38db352fce443a72a86408e55d6caa8cf304a7",
+      "preserved_path": "docs/PHASE3_HANDOFF.md",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "docs/PHASE3_HANDOFF.md"
+    },
+    {
+      "original_path": "docs/PHASE3_PARENT_RECOVERY.md",
+      "original_blob_sha1": "ac4d574bb1cd87c2b17b4864bad30c904038c876",
+      "original_sha256": "75876f2f2a5cc514a050598e86a68159dc0a3de000c04fb8a4e3f1289a75b911",
+      "preserved_path": "docs/PHASE3_PARENT_RECOVERY.md",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "docs/PHASE3_PARENT_RECOVERY.md"
+    },
+    {
+      "original_path": "render_sql.py",
+      "original_blob_sha1": "1c4218738a28cb4430e5f818d87b74d38351981f",
+      "original_sha256": "c21aa786485ecfbce7537d3a54d686c104db2d3ed796892613d017cd73f3a6d9",
+      "preserved_path": "render_sql.py",
+      "disposition": "identical_overlap",
+      "canonical_path": "render_sql.py"
+    },
+    {
+      "original_path": "sql/01_cohort/01_cohort_and_splits.sql",
+      "original_blob_sha1": "e1f2667d69970c96ca10cb0a36e21de2a33d9c64",
+      "original_sha256": "5c2bf061af375e6c3d440a7f18e7007f81d781e65e082f0d6db576f7e9fcd633",
+      "preserved_path": "provenance/github_base/sql/01_cohort/01_cohort_and_splits.sql.txt",
+      "disposition": "archived_original_replaced",
+      "canonical_path": "sql/01_cohort/01_cohort_and_splits.sql"
+    },
+    {
+      "original_path": "sql/04_predictors/01_dense_export.sql",
+      "original_blob_sha1": "f2b0bf0b02e4f9b39f57b6214e0a1965124fbe8e",
+      "original_sha256": "f16e41338a6dfc1fd4c60f4217e4472b46a8ad401f244247de50200677087672",
+      "preserved_path": "sql/04_predictors/01_dense_export.sql",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "sql/04_predictors/01_dense_export.sql"
+    },
+    {
+      "original_path": "sql/04_predictors/02_hourly_approved_12h.sql",
+      "original_blob_sha1": "63ecbf66f63d45ec78fa3ec5bd8db5c6e3328c5d",
+      "original_sha256": "b4bc74831002546a11f032456eddb642518f0f9eeca8cf1289693f2dc5714e1b",
+      "preserved_path": "sql/04_predictors/02_hourly_approved_12h.sql",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "sql/04_predictors/02_hourly_approved_12h.sql"
+    },
+    {
+      "original_path": "sql/04_predictors/03_hourly_predictors_12h.sql",
+      "original_blob_sha1": "821454b8f106b77b4d0bf21643019ec4ffbe9c03",
+      "original_sha256": "05416934960835d15b7af1d43514726b6d463314abf75c14643f45dfa16dd473",
+      "preserved_path": "sql/04_predictors/03_hourly_predictors_12h.sql",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "sql/04_predictors/03_hourly_predictors_12h.sql"
+    },
+    {
+      "original_path": "sql/04_predictors/09_dense_model_export.sql",
+      "original_blob_sha1": "aa94a97d7a5a09cf8327e26bebf482ced666369c",
+      "original_sha256": "bb52224d24bd14a75a68e5851b563c1a0ba93348206efc5c2b3101fb38bb8f82",
+      "preserved_path": "provenance/github_base/sql/04_predictors/09_dense_model_export.sql.txt",
+      "disposition": "archived_duplicate",
+      "canonical_path": "sql/04_predictors/01_dense_export.sql"
+    },
+    {
+      "original_path": "sql/04_predictors/10_approved_hourly_12h.sql",
+      "original_blob_sha1": "753724bcd294260c23116b8bb6e90b7fab52e856",
+      "original_sha256": "3e664a7eef350e2d58607e9a0460ace8da37750678264ba6eff0115aab2258ef",
+      "preserved_path": "provenance/github_base/sql/04_predictors/10_approved_hourly_12h.sql.txt",
+      "disposition": "archived_duplicate",
+      "canonical_path": "sql/04_predictors/02_hourly_approved_12h.sql"
+    },
+    {
+      "original_path": "sql/04_predictors/11_hourly_predictors_12h.sql",
+      "original_blob_sha1": "be1d506a04e7f843b1b6fa2c326ee1fc457e60e9",
+      "original_sha256": "8f91ad48eac7222f25348000e175a65907b42dab3ea31b4727ef9fb0cec7fcea",
+      "preserved_path": "provenance/github_base/sql/04_predictors/11_hourly_predictors_12h.sql.txt",
+      "disposition": "archived_duplicate",
+      "canonical_path": "sql/04_predictors/03_hourly_predictors_12h.sql"
+    },
+    {
+      "original_path": "sql/05_snapshots/01_historical_12h_selection.sql",
+      "original_blob_sha1": "f51fbf0865101babc96044ae341c2ec297eeaa86",
+      "original_sha256": "724f6b3ef076782d0710aa5412808f7afa52cb8d4aa653a5a6d1d916505afd76",
+      "preserved_path": "sql/05_snapshots/01_historical_12h_selection.sql",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "sql/05_snapshots/01_historical_12h_selection.sql"
+    },
+    {
+      "original_path": "sql/05_snapshots/02_outcome_enriched_sampling.sql",
+      "original_blob_sha1": "9f164eb8ace1fe3cb92ded498a2122d80cde4bae",
+      "original_sha256": "7ec33ad3e8cf523f5f71533503f5c2ae54992806f97557ea064aa67e12464ec1",
+      "preserved_path": "provenance/github_base/sql/05_snapshots/02_outcome_enriched_sampling.sql.txt",
+      "disposition": "archived_original_replaced",
+      "canonical_path": "sql/05_snapshots/02_outcome_enriched_sampling.sql"
+    },
+    {
+      "original_path": "sql/05_snapshots/03_multicutoff_irregular_events.sql",
+      "original_blob_sha1": "902d03252aef662ccb52035e27533f6b32d524f9",
+      "original_sha256": "930746aa222eb15493c5c0cbead317941dcaf8adc445107690a814ed3039669e",
+      "preserved_path": "sql/05_snapshots/03_multicutoff_irregular_events.sql",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "sql/05_snapshots/03_multicutoff_irregular_events.sql"
+    },
+    {
+      "original_path": "sql/06_validation/patient_split_audit.sql",
+      "original_blob_sha1": "f6d10cf3bec416a1c42ca2814b88640a0107b049",
+      "original_sha256": "361d84bd5fcadeacd86e6d6a097bfe05f0ef1e1e6718a9a2e72b495a3cde7b3d",
+      "preserved_path": "sql/06_validation/patient_split_audit.sql",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "sql/06_validation/patient_split_audit.sql"
+    },
+    {
+      "original_path": "sql/README.md",
+      "original_blob_sha1": "a2a9b55bd2c87cf46611833bd218a64310e9c560",
+      "original_sha256": "5d83289b2951f31961cb3b172418e2e2bf42c2460f428576e084ee2c0e52d63f",
+      "preserved_path": "provenance/github_base/sql/README.md",
+      "disposition": "archived_original_replaced",
+      "canonical_path": "sql/README.md"
+    },
+    {
+      "original_path": "src/eligibility/target_only_adjudication.py",
+      "original_blob_sha1": "0583ab25bdaed3c4700f055079cb0cf709d04933",
+      "original_sha256": "72cd7ed8057d165b1b3470f2e82c6f41631498f62f992d41ef4a8f7cd19b2580",
+      "preserved_path": "src/eligibility/target_only_adjudication.py",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "src/eligibility/target_only_adjudication.py"
+    },
+    {
+      "original_path": "src/models/effective_number_loss.py",
+      "original_blob_sha1": "9e81b4b579259933c07be0fbfb85c863d3bfe71d",
+      "original_sha256": "3e580c6a5e0a4a18573aec1d8633aae6c11b2580cd5a7259b3e4c6863d5e5247",
+      "preserved_path": "src/models/effective_number_loss.py",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "src/models/effective_number_loss.py"
+    },
+    {
+      "original_path": "src/preprocessing/correction_sequence_loader.py",
+      "original_blob_sha1": "ec508250e6b50904eaf7d5b733af6eda17ddd729",
+      "original_sha256": "15713db4da216ac3dd337625b167aa1b97638327afed1a44a8ca85556070b96d",
+      "preserved_path": "src/preprocessing/correction_sequence_loader.py",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "src/preprocessing/correction_sequence_loader.py"
+    },
+    {
+      "original_path": "src/preprocessing/pooled_features.py",
+      "original_blob_sha1": "8f1086fb8df98cab3a623486d615cc21a80f44d2",
+      "original_sha256": "dda01731c95611bcdefcb372ed520d622a32387493e7be9e019c3c2a1afd8645",
+      "preserved_path": "src/preprocessing/pooled_features.py",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "src/preprocessing/pooled_features.py"
+    },
+    {
+      "original_path": "src/preprocessing/train_fit.py",
+      "original_blob_sha1": "556220c24eea31ffa56f83056f6e63c1d35e58ac",
+      "original_sha256": "36dc7764983526349798f449d8e5b4d23cd3adc6023668d6c9362e025279264f",
+      "preserved_path": "src/preprocessing/train_fit.py",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "src/preprocessing/train_fit.py"
+    },
+    {
+      "original_path": "tests/test_target_only.py",
+      "original_blob_sha1": "3240a37729d2868d0c4c7a92dddccf9c041a41a6",
+      "original_sha256": "1fe09f4396a946a008dd339c6bbe41ef0fa898556a3e7b9f1b447bf322235a1a",
+      "preserved_path": "tests/test_target_only.py",
+      "disposition": "preserved_at_original_path",
+      "canonical_path": "tests/test_target_only.py"
+    }
+  ]
+}

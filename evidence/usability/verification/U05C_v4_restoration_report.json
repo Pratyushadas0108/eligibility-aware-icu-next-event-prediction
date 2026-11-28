@@ -1,0 +1,43 @@
+{
+  "selected_model": "V4_CONFIRM_C",
+  "base_source_sha256": "ef69ca3c903dd5bde0fdc4b80a3083bda884847cbca3ec380b746d50dbd649f7",
+  "v4_source_sha256": "8c4eba03dea6a24e92ee8b06ab1c0399c10f0375b6afb47ddfdc37a6dd20e2a7",
+  "vocabulary_sha256": "a7ab2afdc564f5731bb2603e7de2920a705b4f66489b9f214e94d9097993f341",
+  "vocabulary_sizes": {
+    "feature_vocabulary": 103,
+    "event_type_vocabulary": 6,
+    "source_vocabulary": 15,
+    "unit_vocabulary": 29,
+    "category_vocabulary": 105
+  },
+  "results": [
+    {
+      "seed": 2026,
+      "checkpoint_sha256": "1c426ab5a8aad8f54747249248d718f575067d9ebb658050f88e0f84077f2f4f",
+      "strict_loading": true,
+      "parameters": 1235812,
+      "finite_forward_pass": true,
+      "status": "PASS"
+    },
+    {
+      "seed": 2027,
+      "checkpoint_sha256": "f82a58f9e2f5e5fbf337531f4688baaaa2c91c0afdc3ac788129bb92269a0010",
+      "strict_loading": true,
+      "parameters": 1235812,
+      "finite_forward_pass": true,
+      "status": "PASS"
+    },
+    {
+      "seed": 2028,
+      "checkpoint_sha256": "0cad07e957bc4c54f49b194307499eee1d7431610cf80ad1f6d243f46e4bdf01",
+      "strict_loading": true,
+      "parameters": 1235812,
+      "finite_forward_pass": true,
+      "status": "PASS"
+    }
+  ],
+  "ensemble_forward_pass": true,
+  "synthetic_encoded_input": true,
+  "raw_clinical_encoding_verified": false,
+  "training_executed": false
+}

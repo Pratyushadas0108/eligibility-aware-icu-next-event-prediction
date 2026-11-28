@@ -1,0 +1,206 @@
+{
+  "synthetic_clinical_input": true,
+  "hypothetical_history_scenarios": true,
+  "actual_trained_v4_predictions": true,
+  "scenarios": [
+    {
+      "scenario": "S01_no_prior_events",
+      "history": {
+        "AKI": {
+          "status": "absent",
+          "onset_hours": null
+        },
+        "Invasive ventilation": {
+          "status": "absent",
+          "onset_hours": null
+        },
+        "Vasopressor": {
+          "status": "absent",
+          "onset_hours": null
+        }
+      },
+      "original_probabilities": [
+        0.35631729165712994,
+        0.005974783057657381,
+        0.43713364998499554,
+        0.20057429124911627
+      ],
+      "status": "PASS",
+      "eligible": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "masked_probabilities": [
+        0.3563172859742615,
+        0.00597478296236617,
+        0.4371336430131952,
+        0.20057428805017719
+      ],
+      "ranked_eligible_outcomes": [
+        {
+          "outcome": "Invasive ventilation",
+          "probability": 0.4371336430131952
+        },
+        {
+          "outcome": "No selected event",
+          "probability": 0.3563172859742615
+        },
+        {
+          "outcome": "Vasopressor",
+          "probability": 0.20057428805017719
+        }
+      ]
+    },
+    {
+      "scenario": "S02_prior_AKI",
+      "history": {
+        "AKI": {
+          "status": "present",
+          "onset_hours": 10.5
+        },
+        "Invasive ventilation": {
+          "status": "absent",
+          "onset_hours": null
+        },
+        "Vasopressor": {
+          "status": "absent",
+          "onset_hours": null
+        }
+      },
+      "original_probabilities": [
+        0.35631729165712994,
+        0.005974783057657381,
+        0.43713364998499554,
+        0.20057429124911627
+      ],
+      "status": "PASS",
+      "eligible": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "masked_probabilities": [
+        0.3584590007043768,
+        0.0,
+        0.4397611202620479,
+        0.20177987903357528
+      ],
+      "ranked_eligible_outcomes": [
+        {
+          "outcome": "Invasive ventilation",
+          "probability": 0.4397611202620479
+        },
+        {
+          "outcome": "No selected event",
+          "probability": 0.3584590007043768
+        },
+        {
+          "outcome": "Vasopressor",
+          "probability": 0.20177987903357528
+        }
+      ]
+    },
+    {
+      "scenario": "S03_prior_two_events",
+      "history": {
+        "AKI": {
+          "status": "present",
+          "onset_hours": 10.5
+        },
+        "Invasive ventilation": {
+          "status": "present",
+          "onset_hours": 3.0
+        },
+        "Vasopressor": {
+          "status": "absent",
+          "onset_hours": null
+        }
+      },
+      "original_probabilities": [
+        0.35631729165712994,
+        0.005974783057657381,
+        0.43713364998499554,
+        0.20057429124911627
+      ],
+      "status": "PASS",
+      "eligible": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "masked_probabilities": [
+        0.6398324244687259,
+        0.0,
+        0.0,
+        0.3601675755312742
+      ],
+      "ranked_eligible_outcomes": [
+        {
+          "outcome": "No selected event",
+          "probability": 0.6398324244687259
+        },
+        {
+          "outcome": "Vasopressor",
+          "probability": 0.3601675755312742
+        }
+      ]
+    },
+    {
+      "scenario": "S04_all_prior_events",
+      "history": {
+        "AKI": {
+          "status": "present",
+          "onset_hours": 10.5
+        },
+        "Invasive ventilation": {
+          "status": "present",
+          "onset_hours": 3.0
+        },
+        "Vasopressor": {
+          "status": "present",
+          "onset_hours": 4.0
+        }
+      },
+      "original_probabilities": [
+        0.35631729165712994,
+        0.005974783057657381,
+        0.43713364998499554,
+        0.20057429124911627
+      ],
+      "status": "NO_ELIGIBLE_INCIDENT_ENDPOINT",
+      "masked_probabilities": null,
+      "ranked_eligible_outcomes": null
+    },
+    {
+      "scenario": "S05_unknown_history",
+      "history": {
+        "AKI": {
+          "status": "unknown",
+          "onset_hours": null
+        },
+        "Invasive ventilation": {
+          "status": "absent",
+          "onset_hours": null
+        },
+        "Vasopressor": {
+          "status": "absent",
+          "onset_hours": null
+        }
+      },
+      "original_probabilities": [
+        0.35631729165712994,
+        0.005974783057657381,
+        0.43713364998499554,
+        0.20057429124911627
+      ],
+      "status": "HISTORY_UNRESOLVED",
+      "masked_probabilities": null,
+      "ranked_eligible_outcomes": null
+    }
+  ],
+  "research_use_only": true
+}

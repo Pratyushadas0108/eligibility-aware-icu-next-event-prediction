@@ -1,0 +1,74 @@
+[
+  {
+    "path": "sql/04_predictors/00_hourly_assembly.sql",
+    "job_id": "job__1PxIKNL0yZql21EcOPDuhZgOlmp",
+    "original_status": "invalidQuery",
+    "extracted_text_sha256": "a2394e8e1b6e8f42ed6a19ceb6be71c04a9b033aea0571e812988478daa54611",
+    "portable_sha256": "d4bcfeba1d86a4a13b007305f5f29e047cb0db1c83a10229fc492ae45e1fdb99",
+    "edits": [
+      "Correct final reporting alias t.table_name to t.table_id"
+    ],
+    "refs": [
+      "INFORMATION_SCHEMA",
+      "__TABLES__",
+      "approved_cohort_multisnapshot_v2",
+      "hourly_clinical_support_multilabel_v2",
+      "hourly_grid_multilabel_v2",
+      "hourly_laboratory_multilabel_v2_1",
+      "hourly_vitals_multilabel_v2",
+      "laboratory_events_multisnapshot_v2_1",
+      "multilabel_outcomes_multisnapshot_v2",
+      "temporal_dataset_hourly_multilabel_v2"
+    ]
+  },
+  {
+    "path": "sql/02_outcomes/07a_final_masks.sql",
+    "job_id": "job_n-n1OUNpsoPgsrNZ9FHp9Nb2isCw",
+    "original_status": "null",
+    "extracted_text_sha256": "0dde2faf7e4ae18ee1d59cb79229f576ef4f7eae62ff834513d8aa6fd0893ef2",
+    "portable_sha256": "a6bac6cfc482f72a352710d0101e7d2976dc242cb94dc21c0f4de104934085af",
+    "edits": [],
+    "refs": [
+      "INFORMATION_SCHEMA",
+      "aki_evidence_multisnapshot_v2",
+      "multilabel_outcomes_multisnapshot_v2",
+      "multilabel_outcomes_multisnapshot_v2_1"
+    ]
+  },
+  {
+    "path": "sql/04_predictors/04_irregular_events.sql",
+    "job_id": "job_JL4COy_Ii9hAyQDJfj0DX8UG6qAP",
+    "original_status": "null",
+    "extracted_text_sha256": "783874ef4a45604d8ab2a2ee5936136459e327cf04d581d86d3a81c0dfd5f8ad",
+    "portable_sha256": "76745ae8bf6dde7d54da9c2eba985e4fa089ea390176419d9b91b5a4ad8d77d1",
+    "edits": [],
+    "refs": [
+      "INFORMATION_SCHEMA",
+      "__TABLES__",
+      "laboratory_events_multisnapshot_v2_1",
+      "prediction_snapshots_multilabel_v2",
+      "temporal_event_sequence_multilabel_v2",
+      "vasoactive_evidence_multisnapshot_v2",
+      "ventilation_evidence_multisnapshot_v2"
+    ]
+  },
+  {
+    "path": "sql/06_validation/08_final_dataset_audit.sql",
+    "job_id": "job_AIGe_tYbIqPq-JAPAEPFI5e848MR",
+    "original_status": "null",
+    "extracted_text_sha256": "c4df0f6f0008dc81af93a01d125f385792cd3755e47b635b170cfd93369af5b5",
+    "portable_sha256": "864abb024e43175ee515211823f16e9891ed88b922a49e2ec8fcec8a0b2cff0a",
+    "edits": [],
+    "refs": [
+      "INFORMATION_SCHEMA",
+      "clinical_review_sample_multisnapshot_v2",
+      "feature_dictionary_multisnapshot_v2",
+      "final_dataset_audit_multisnapshot_v2",
+      "multilabel_outcomes_multisnapshot_v2_1",
+      "multisnapshot_comparison_v2",
+      "temporal_dataset_hourly_multilabel_v2",
+      "temporal_event_sequence_multilabel_v2",
+      "treatment_decisions_multisnapshot_v2"
+    ]
+  }
+]

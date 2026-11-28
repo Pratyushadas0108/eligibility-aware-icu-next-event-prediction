@@ -1,0 +1,119 @@
+{
+  "archived_shard_sha256": "fda511e211a19a6a65cbcd9712f1d8f3518885d4aef981061cf74a86db41dac3",
+  "original_staging_sha256": "93b6aa26bbec8224e38445c8b38cc1f3bf2620cd08a312e0cd433adfdcbb3051",
+  "total_shard_stays": 117,
+  "stays_passed": 117,
+  "field_results": {
+    "feature_ids": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "event_type_ids": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "source_ids": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "unit_ids": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "category_ids": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "numeric_values": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "numeric_present": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "categorical_present": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "absolute_time": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "same_feature_gap": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "any_event_gap": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "same_gap_present": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "any_gap_present": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    },
+    "clipped_to_icu_start": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_absolute_difference": 0.0
+    }
+  },
+  "staging_to_sequence_parity_pass": true,
+  "failures": [],
+  "raw_diagnostics_available": true,
+  "raw_diagnostic_counts": {
+    "stays_checked": 32,
+    "raw_event_rows": 7435,
+    "staged_event_rows": 7302,
+    "duplicate_raw_source_ids": 0,
+    "duplicate_staging_source_ids": 0,
+    "negative_event_time_rows": 0,
+    "event_at_or_after_landmark_rows": 0,
+    "availability_before_event_rows": 277,
+    "availability_at_or_after_landmark_rows": 0,
+    "missing_availability_rows": 0,
+    "unsupported_event_type_rows": 0,
+    "extra_raw_event_instances": 133,
+    "missing_raw_event_instances": 0,
+    "stays_with_exact_event_membership": 2
+  },
+  "extra_raw_events_by_feature": {
+    "[\"vitals::glucose\",\"mg/dL\",\"NUMERIC_RECORD\"]": 133
+  },
+  "raw_to_sequence_parity_verified": false,
+  "full_cohort_parity_claimed": false,
+  "preprocessing_refitted": false,
+  "training_executed": false,
+  "patient_records_exported": false
+}

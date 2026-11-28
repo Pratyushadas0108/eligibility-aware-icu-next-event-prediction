@@ -1,0 +1,38 @@
+{
+  "model": "MOMENT-1-small",
+  "model_revision": "411e288267f82cce86296dbe4d6c8bc533cc162f",
+  "checkpoint_sha256": "785e6c6f57ffa7cac7e2a1fff6369618d49f2f441563ddea76c866231e5aa877",
+  "experiments": {
+    "B02-B": "pretrained",
+    "B02-C": "random"
+  },
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "channels": 146,
+  "time_bins": 48,
+  "patch_count": 6,
+  "parameters": 35636420,
+  "all_parameters_trainable": true,
+  "head_initialization_matched": true,
+  "micro_batch_size": 32,
+  "effective_batch_size": 32,
+  "gradient_accumulation_steps": 1,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "loss": "unweighted_ce",
+  "maximum_epochs": 30,
+  "early_stopping_patience": 6,
+  "gradient_clip": 1.0,
+  "selection_metric": "validation_macro_ap",
+  "mixed_precision": false,
+  "candidate_mask": false,
+  "clinical_grid_hashes": {
+    "train": "1e97d80f0c53ae938ced9c8845233f8ba67f84200b9331c368f94201a45ae66a",
+    "validation": "f29898fb10eea123700f3ea65ce61461e95d5ebac94b68de8ddabaa4c7071973"
+  },
+  "test_used": false
+}

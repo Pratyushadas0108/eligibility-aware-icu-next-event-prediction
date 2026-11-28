@@ -1,0 +1,30 @@
+{
+  "sklearn_version": "1.6.1",
+  "input_dimension": 414,
+  "feature_blocks": {
+    "numeric_means": [
+      0,
+      103
+    ],
+    "numeric_last": [
+      103,
+      206
+    ],
+    "feature_fractions": [
+      206,
+      309
+    ],
+    "category_fractions": [
+      309,
+      414
+    ]
+  },
+  "selected_C": 0.01,
+  "selection_metric": "VALIDATION four-class macro-AUPRC",
+  "coefficient_probability_replay": "PASS",
+  "solver": "lbfgs",
+  "penalty": "l2",
+  "class_weight": null,
+  "random_state": 2026,
+  "max_iter": 2000
+}

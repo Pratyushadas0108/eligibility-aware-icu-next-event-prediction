@@ -1,0 +1,24 @@
+{
+  "original_transformer.py": {
+    "source": "MIMIC_A100_Training_Outputs/07_V4_transformer_improvement/CELL_031_protocol/original_transformer.py",
+    "original_sha256": "ef69ca3c903dd5bde0fdc4b80a3083bda884847cbca3ec380b746d50dbd649f7",
+    "adapted_sha256": "ef69ca3c903dd5bde0fdc4b80a3083bda884847cbca3ec380b746d50dbd649f7"
+  },
+  "v4_temporal_transformer.py": {
+    "source": "MIMIC_A100_Training_Outputs/07_V4_transformer_improvement/CELL_046_049_temporal_pooling/v4_temporal_transformer.py",
+    "original_sha256": "8c4eba03dea6a24e92ee8b06ab1c0399c10f0375b6afb47ddfdc37a6dd20e2a7",
+    "adapted_sha256": "fd892ee6b82b18ca43cf983b09da230f67482411f4ffc30268d9345ee65686e9"
+  },
+  "config_2026.json": {
+    "source": "MIMIC_A100_Training_Outputs/07_V4_transformer_improvement/CELL_065_067_confirmation/V4_CONFIRM_C/seed_2026/run_config.json",
+    "sha256": "c8b7ea8426d311af2639e15a3486bf0c740fe628eb7d80a5388525b22f4fdeb0"
+  },
+  "config_2027.json": {
+    "source": "MIMIC_A100_Training_Outputs/07_V4_transformer_improvement/CELL_065_067_confirmation/V4_CONFIRM_C/seed_2027/run_config.json",
+    "sha256": "7ae75dfc3ef19eab49cf364c236e188fd30fbe7ee2688a6ee77f0b9aba22aee0"
+  },
+  "config_2028.json": {
+    "source": "MIMIC_A100_Training_Outputs/07_V4_transformer_improvement/CELL_065_067_confirmation/V4_CONFIRM_C/seed_2028/run_config.json",
+    "sha256": "1ecf820cc87a2dee3ddd96d135f0b78c749cfc396c5f7734b3d100a1198ae2eb"
+  }
+}

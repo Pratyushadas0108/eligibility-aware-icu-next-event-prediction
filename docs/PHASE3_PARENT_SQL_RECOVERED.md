@@ -1,0 +1,1 @@
+Recovered from pasted BigQuery parent job metadata. Only project/dataset names and Step 6D reporting typo changed. No SQL executed. Run only in fresh authorized dataset after dependencies are established. Step 8 creates a restricted clinical review sample; never export or commit its rows.

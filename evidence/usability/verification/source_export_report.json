@@ -1,0 +1,49 @@
+{
+  "source_export_status": "SOURCE_ONLY_NOTEBOOK_EXPORTED",
+  "expected_source_cells": [
+    "U04C",
+    "U05C",
+    "U05D",
+    "U06B1",
+    "U06B3",
+    "U06B4",
+    "U06C1",
+    "U06C2",
+    "U06D1",
+    "U06D2",
+    "U07B",
+    "U08A",
+    "U09A",
+    "U09B",
+    "U09C"
+  ],
+  "recovered_source_cells": [
+    "U04C",
+    "U05C",
+    "U05D",
+    "U06B1",
+    "U06B3",
+    "U06B4",
+    "U06C1",
+    "U06C2",
+    "U06D1",
+    "U06D2",
+    "U07B",
+    "U08A",
+    "U09A",
+    "U09B",
+    "U09C"
+  ],
+  "missing_source_cells": [],
+  "reusable_functions_recovered": [
+    "construct_pooled_features",
+    "encode_clinical_events",
+    "encode_gap",
+    "make_category",
+    "make_feature"
+  ],
+  "all_required_functions_recovered": true,
+  "executed_outputs_exported": false,
+  "standalone_notebook_execution_verified": false,
+  "manual_source_privacy_review_required": true
+}

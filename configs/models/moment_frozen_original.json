@@ -1,0 +1,26 @@
+{
+  "experiment_id": "B02-A",
+  "architecture": "FrozenMOMENTClassifier",
+  "initialization": "Published frozen backbone",
+  "classification_head_pretrained": false,
+  "representation_manifest_sha256": "dfafdb080096afa06411eb89e8bb7425393a52eba62c6ebb209205722e330a5f",
+  "input_dimension": 74752,
+  "trainable_parameters": 299012,
+  "head_dropout": 0.1,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "batch_size": 32,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "optimizer": "AdamW",
+  "loss": "unweighted_ce",
+  "maximum_epochs": 30,
+  "early_stopping_patience": 6,
+  "gradient_clip": 1.0,
+  "selection_metric": "validation_macro_ap",
+  "mixed_precision": false,
+  "test_used": false
+}

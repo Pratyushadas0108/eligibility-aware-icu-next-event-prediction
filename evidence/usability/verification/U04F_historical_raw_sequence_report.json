@@ -1,0 +1,308 @@
+{
+  "active_component_count": 50,
+  "component_reports": [
+    {
+      "component": "blood_gas_derived::arterial_aado2_calc",
+      "sha256_verified": true,
+      "sample_event_rows": 96
+    },
+    {
+      "component": "blood_gas_derived::arterial_pao2fio2ratio",
+      "sha256_verified": true,
+      "sample_event_rows": 96
+    },
+    {
+      "component": "blood_gas_direct",
+      "sha256_verified": true,
+      "sample_event_rows": 1849
+    },
+    {
+      "component": "blood_gas_specimen::specimen_label",
+      "sha256_verified": true,
+      "sample_event_rows": 218
+    },
+    {
+      "component": "gcs_provenance::endotrachflag",
+      "sha256_verified": true,
+      "sample_event_rows": 518
+    },
+    {
+      "component": "gcs_provenance::normal_default_used_in_total",
+      "sha256_verified": true,
+      "sample_event_rows": 518
+    },
+    {
+      "component": "gcs_provenance::prior_component_used_in_total",
+      "sha256_verified": true,
+      "sample_event_rows": 518
+    },
+    {
+      "component": "gcs_provenance::reference_special_total_15",
+      "sha256_verified": true,
+      "sample_event_rows": 518
+    },
+    {
+      "component": "gcs_reference::gcs",
+      "sha256_verified": true,
+      "sample_event_rows": 518
+    },
+    {
+      "component": "gcs_reference::gcseyes",
+      "sha256_verified": true,
+      "sample_event_rows": 516
+    },
+    {
+      "component": "gcs_reference::gcsmotor",
+      "sha256_verified": true,
+      "sample_event_rows": 512
+    },
+    {
+      "component": "gcs_reference::gcsverbal",
+      "sha256_verified": true,
+      "sample_event_rows": 517
+    },
+    {
+      "component": "laboratory",
+      "sha256_verified": true,
+      "sample_event_rows": 2649
+    },
+    {
+      "component": "oxygen_delivery::o2_delivery_device_1",
+      "sha256_verified": true,
+      "sample_event_rows": 376
+    },
+    {
+      "component": "oxygen_delivery::o2_delivery_device_2",
+      "sha256_verified": true,
+      "sample_event_rows": 14
+    },
+    {
+      "component": "oxygen_delivery::o2_delivery_device_3",
+      "sha256_verified": true,
+      "sample_event_rows": 0
+    },
+    {
+      "component": "oxygen_delivery::o2_delivery_device_4",
+      "sha256_verified": true,
+      "sample_event_rows": 0
+    },
+    {
+      "component": "oxygen_delivery::o2_flow",
+      "sha256_verified": true,
+      "sample_event_rows": 145
+    },
+    {
+      "component": "oxygen_delivery::o2_flow_additional",
+      "sha256_verified": true,
+      "sample_event_rows": 12
+    },
+    {
+      "component": "treatment_rate",
+      "sha256_verified": true,
+      "sample_event_rows": 171
+    },
+    {
+      "component": "urine_volume",
+      "sha256_verified": true,
+      "sample_event_rows": 697
+    },
+    {
+      "component": "ventilator::fio2",
+      "sha256_verified": true,
+      "sample_event_rows": 176
+    },
+    {
+      "component": "ventilator::flow_rate",
+      "sha256_verified": true,
+      "sample_event_rows": 45
+    },
+    {
+      "component": "ventilator::minute_volume",
+      "sha256_verified": true,
+      "sample_event_rows": 131
+    },
+    {
+      "component": "ventilator::peep",
+      "sha256_verified": true,
+      "sample_event_rows": 137
+    },
+    {
+      "component": "ventilator::plateau_pressure",
+      "sha256_verified": true,
+      "sample_event_rows": 68
+    },
+    {
+      "component": "ventilator::respiratory_rate_set",
+      "sha256_verified": true,
+      "sample_event_rows": 105
+    },
+    {
+      "component": "ventilator::respiratory_rate_spontaneous",
+      "sha256_verified": true,
+      "sample_event_rows": 124
+    },
+    {
+      "component": "ventilator::respiratory_rate_total",
+      "sha256_verified": true,
+      "sample_event_rows": 130
+    },
+    {
+      "component": "ventilator::tidal_volume_observed",
+      "sha256_verified": true,
+      "sample_event_rows": 130
+    },
+    {
+      "component": "ventilator::tidal_volume_set",
+      "sha256_verified": true,
+      "sample_event_rows": 101
+    },
+    {
+      "component": "ventilator::tidal_volume_spontaneous",
+      "sha256_verified": true,
+      "sample_event_rows": 32
+    },
+    {
+      "component": "ventilator::ventilator_mode",
+      "sha256_verified": true,
+      "sample_event_rows": 88
+    },
+    {
+      "component": "ventilator::ventilator_mode_hamilton",
+      "sha256_verified": true,
+      "sample_event_rows": 46
+    },
+    {
+      "component": "ventilator::ventilator_type",
+      "sha256_verified": true,
+      "sample_event_rows": 128
+    },
+    {
+      "component": "vitals::dbp",
+      "sha256_verified": true,
+      "sample_event_rows": 1620
+    },
+    {
+      "component": "vitals::dbp_ni",
+      "sha256_verified": true,
+      "sample_event_rows": 1016
+    },
+    {
+      "component": "vitals::glucose",
+      "sha256_verified": true,
+      "sample_event_rows": 240
+    },
+    {
+      "component": "vitals::glucose_item_220621_unit_unspecified",
+      "sha256_verified": true,
+      "sample_event_rows": 2
+    },
+    {
+      "component": "vitals::glucose_item_225664_unit_unspecified",
+      "sha256_verified": true,
+      "sample_event_rows": 177
+    },
+    {
+      "component": "vitals::glucose_item_226537_unit_unspecified",
+      "sha256_verified": true,
+      "sample_event_rows": 5
+    },
+    {
+      "component": "vitals::heart_rate",
+      "sha256_verified": true,
+      "sample_event_rows": 1630
+    },
+    {
+      "component": "vitals::mbp",
+      "sha256_verified": true,
+      "sample_event_rows": 1615
+    },
+    {
+      "component": "vitals::mbp_ni",
+      "sha256_verified": true,
+      "sample_event_rows": 1012
+    },
+    {
+      "component": "vitals::resp_rate",
+      "sha256_verified": true,
+      "sample_event_rows": 1641
+    },
+    {
+      "component": "vitals::sbp",
+      "sha256_verified": true,
+      "sample_event_rows": 1620
+    },
+    {
+      "component": "vitals::sbp_ni",
+      "sha256_verified": true,
+      "sample_event_rows": 1016
+    },
+    {
+      "component": "vitals::spo2",
+      "sha256_verified": true,
+      "sample_event_rows": 1601
+    },
+    {
+      "component": "vitals::temperature",
+      "sha256_verified": true,
+      "sample_event_rows": 462
+    },
+    {
+      "component": "vitals::temperature_site",
+      "sha256_verified": true,
+      "sample_event_rows": 481
+    }
+  ],
+  "sample_validation_stays": 117,
+  "reference_event_rows": 26037,
+  "replayed_event_rows": 26037,
+  "event_membership_and_order_pass": true,
+  "original_sequence_length_pass": true,
+  "field_results": {
+    "feature_ids": {
+      "exact_match": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "event_type_ids": {
+      "exact_match": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "source_ids": {
+      "exact_match": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "unit_ids": {
+      "exact_match": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "category_ids": {
+      "exact_match": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "numeric_values": {
+      "exact_match": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "numeric_present": {
+      "exact_match": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "categorical_present": {
+      "exact_match": true,
+      "maximum_absolute_difference": 0.0
+    },
+    "absolute_time": {
+      "exact_match": true,
+      "maximum_absolute_difference": 0.0
+    }
+  },
+  "raw_to_staging_exact_pass": true,
+  "staging_to_sequence_exact_pass": true,
+  "historical_raw_to_sequence_pass": true,
+  "availability_before_event_rows": 874,
+  "historical_timestamp_semantics_preserved": true,
+  "portable_clinical_encoder_real_record_parity": false,
+  "full_cohort_parity_claimed": false,
+  "preprocessing_refitted": false,
+  "training_executed": false,
+  "patient_records_exported": false
+}

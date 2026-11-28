@@ -1,0 +1,14 @@
+{
+  "contract_sha256": "7d98ca86ccc52b874fca74d3b390e5a11d61524b9680fd6d2388dc304058aabe",
+  "run_config_sha256": "0d8bb61f7c817607f84599fe486637cc1213969a8ba26273062de0b9d20ada6f",
+  "selection_seed": 2026,
+  "selected_grid_index": 1,
+  "selected_parameters": {
+    "max_depth": 3,
+    "min_child_weight": 1
+  },
+  "selected_seed2026_macro_auprc": 0.4648527383220084,
+  "selection_rule": "Highest validation four-class macro-AP",
+  "tie_break": "Smaller max_depth, then larger min_child_weight",
+  "additional_seed_selection": false
+}

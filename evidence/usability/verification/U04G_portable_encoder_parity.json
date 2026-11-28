@@ -1,0 +1,101 @@
+{
+  "validation_stays": 117,
+  "raw_event_rows": 26037,
+  "stays_passed": 117,
+  "field_results": {
+    "feature_ids": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "event_type_ids": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "source_ids": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "unit_ids": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "category_ids": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "numeric_values": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "numeric_present": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "categorical_present": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "absolute_time": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "same_feature_gap": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "any_event_gap": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "same_gap_present": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "any_gap_present": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    },
+    "clipped_to_icu_start": {
+      "comparisons": 117,
+      "exact_matches": 117,
+      "numerical_matches": 117,
+      "maximum_difference": 0.0
+    }
+  },
+  "failures": [],
+  "portable_encoder_historical_adapter_parity": true,
+  "historical_timestamp_adapter_used": true,
+  "production_encoder_modified": false,
+  "synthetic_predictions_input_unchanged": true,
+  "production_timestamp_validation_preserved": true,
+  "full_cohort_parity_claimed": false,
+  "preprocessing_refitted": false,
+  "training_executed": false,
+  "patient_records_exported": false
+}

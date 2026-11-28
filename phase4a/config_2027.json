@@ -1,0 +1,52 @@
+{
+  "experiment_id": "V4_CONFIRM_C",
+  "seed": 2027,
+  "model_description": {
+    "architecture": "V4TemporalTransformer",
+    "model_config": {
+      "unit_embedding_dimension": 8,
+      "output_classes": 4,
+      "dropout": 0.15,
+      "continuous_projection_dimension": 16,
+      "source_embedding_dimension": 8,
+      "number_of_heads": 8,
+      "category_embedding_dimension": 16,
+      "model_dimension": 256,
+      "feedforward_dimension": 512,
+      "feature_embedding_dimension": 64,
+      "number_of_layers": 2,
+      "continuous_fields": [
+        "numeric_values",
+        "numeric_present",
+        "categorical_present",
+        "absolute_time",
+        "same_feature_gap",
+        "any_event_gap",
+        "same_gap_present",
+        "any_gap_present",
+        "clipped_to_icu_start"
+      ],
+      "event_type_embedding_dimension": 8
+    },
+    "relative_time": true,
+    "pooling": "cls",
+    "initialization": "scratch",
+    "screening_cell": "46",
+    "candidate_mask": false,
+    "confirmation_protocol_sha256": "c686f75b293487f26ba3257607ec50bca5f682eee35ee3545089ecc6803d7d61"
+  },
+  "use_pooled": false,
+  "loss_name": "effective_number_ce",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "batch_size": 32,
+  "max_epochs": 30,
+  "patience": 6,
+  "gradient_clip": 1.0,
+  "mixed_precision": true,
+  "train_n": 12785,
+  "validation_n": 2621,
+  "output_mode": "unrestricted_four_class",
+  "model_selection": "validation_macro_ap",
+  "test_used": false
+}

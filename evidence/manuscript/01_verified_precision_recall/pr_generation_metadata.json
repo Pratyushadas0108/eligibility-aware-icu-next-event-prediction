@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "cohort_size": 2735,
+  "class_names": [
+    "No selected event",
+    "AKI",
+    "Invasive ventilation",
+    "Vasopressor initiation"
+  ],
+  "class_counts": [
+    480,
+    1993,
+    148,
+    114
+  ],
+  "models_verified": 9,
+  "class_ap_values_verified": 36,
+  "source_archives_verified": 9,
+  "seed_ensembles_verified": 8,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "curve_method": "Downsampled empirical precision-recall coordinates at approximately equally spaced recall levels. AP calculated from complete original predictions.",
+  "individual_predictions_exported": false,
+  "patient_identifiers_exported": false,
+  "probability_thresholds_exported": false,
+  "new_model_training": false,
+  "new_model_inference": false
+}

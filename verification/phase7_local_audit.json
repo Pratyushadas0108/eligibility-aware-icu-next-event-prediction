@@ -1,0 +1,22 @@
+{
+  "status": "LOCAL_ACCEPTANCE_PASS_AUTHORIZED_REPLAY_PENDING",
+  "github_base_files_verified": 26,
+  "u10_manifest_files_verified": 43,
+  "moment_manifest_files_verified": 4,
+  "local_tests_passed": 20,
+  "local_tests_failed": 0,
+  "canonical_sql_rendered": 17,
+  "read_only_sql_audit_rendered": 1,
+  "notebook_readiness": {
+    "01": "synthetic_checks_pass",
+    "02": "readiness_pass",
+    "03": "readiness_pass"
+  },
+  "manuscript_table3_metrics": 63,
+  "manuscript_table3_ci_endpoints": 18,
+  "automated_privacy_screen_pass": true,
+  "authorized_checkpoint_acceptance": "pending",
+  "bigquery_end_to_end_replay": "not performed",
+  "public_release_approved": false,
+  "remote_modified": false
+}

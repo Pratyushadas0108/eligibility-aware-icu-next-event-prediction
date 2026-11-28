@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "training_executed": false,
+  "patient_records_exported": false,
+  "tolerance": 1e-05,
+  "notebooks": {
+    "01_evidence_and_synthetic_checks.ipynb": "PASS",
+    "02_authorized_v4_inference.ipynb": "PASS",
+    "03_authorized_nine_model_comparison.ipynb": "PASS"
+  },
+  "models": {
+    "V4 Transformer": {
+      "max_probability_error": 8.326672684688674e-17,
+      "pass": true
+    },
+    "Original Transformer": {
+      "max_probability_error": 5.551115123125783e-17,
+      "pass": true
+    },
+    "Standard Transformer": {
+      "max_probability_error": 2.7755575615628914e-17,
+      "pass": true
+    },
+    "Logistic Regression": {
+      "max_probability_error": 8.326672684688674e-17,
+      "pass": true
+    },
+    "XGBoost": {
+      "max_probability_error": 6.245004513516506e-17,
+      "pass": true
+    },
+    "STraTS": {
+      "max_probability_error": 5.551115123125783e-17,
+      "pass": true
+    },
+    "Frozen MOMENT": {
+      "max_probability_error": 5.960464477539063e-08,
+      "pass": true
+    },
+    "Fine-tuned MOMENT": {
+      "max_probability_error": 9.934107464415476e-08,
+      "pass": true
+    },
+    "Random-initialized MOMENT": {
+      "max_probability_error": 1.5894571941954538e-07,
+      "pass": true
+    }
+  },
+  "moment_device": "cpu",
+  "torch_version": "2.14.1+cu130",
+  "public_config_current_sha256": "6456b8e6f017323e8ef372c338c993380e246cb6291ffb8ca21fe7dfc53d0a6f",
+  "archived_package_python_files": 21,
+  "encoder_exact": true
+}

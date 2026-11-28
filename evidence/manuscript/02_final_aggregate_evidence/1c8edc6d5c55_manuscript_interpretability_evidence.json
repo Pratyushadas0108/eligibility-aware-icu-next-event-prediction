@@ -1,0 +1,20 @@
+{
+  "v4_validation_macro_ap": 0.49970932458351475,
+  "v4_component_rank_consistency": 0.9603174603174605,
+  "v4_feature_rank_consistency": 0.6932405264511302,
+  "v4_relative_time_macro_ap_drop": 0.0394494143110525,
+  "v4_relative_time_drop_ci": [
+    0.0242655073751684,
+    0.0541155979728356
+  ],
+  "pretrained_moment_validation_macro_ap": 0.4281139026247413,
+  "random_moment_validation_macro_ap": 0.4139855994362911,
+  "pretrained_moment_feature_stability": 0.8939521713494317,
+  "random_moment_feature_stability": 0.8201694845530464,
+  "cross_model_feature_rank_agreement": 0.7284237612770205,
+  "cross_model_family_rank_agreement": 0.895141895141895,
+  "bootstrap_feature_rank_stability": 0.9986825412405439,
+  "bootstrap_top10_overlap": 9.810333333333332,
+  "leave_one_seed_out_stability": 0.9722884776452241,
+  "top_component_perturbation_agreement": 0.7142857142857143
+}

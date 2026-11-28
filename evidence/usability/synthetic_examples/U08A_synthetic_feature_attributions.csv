@@ -1,0 +1,10 @@
+feature_name,relative_importance
+urine::documented_volume,0.40036416
+laboratory::chemistry::creatinine,0.22139856
+vitals::heart_rate,0.12503572
+vitals::spo2,0.074191794
+vitals::sbp,0.06418975
+vitals::resp_rate,0.061039038
+vitals::temperature,0.022962768
+laboratory::chemistry::potassium,0.022041552
+vitals::dbp,0.0087767895

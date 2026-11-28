@@ -1,0 +1,20 @@
+{
+  "file_types": {
+    "": 1,
+    ".md": 23,
+    ".txt": 12,
+    ".json": 45,
+    ".py": 55,
+    ".sha256": 1,
+    ".ipynb": 4,
+    ".csv": 22,
+    ".png": 5,
+    ".pdf": 5,
+    ".svg": 5,
+    ".npz": 2,
+    ".sql": 18
+  },
+  "failures": [],
+  "automated_screen_pass": true,
+  "public_disclosure_approved": false
+}
