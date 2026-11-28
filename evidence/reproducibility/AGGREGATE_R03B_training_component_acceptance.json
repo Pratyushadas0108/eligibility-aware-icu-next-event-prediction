@@ -1,0 +1,22 @@
+{
+  "training_modules_imported": 4,
+  "archived_selection_checks_passed": 45,
+  "archived_selection_checks_requiring_review": 0,
+  "sampler_checks": {
+    "complete_epoch_coverage": true,
+    "no_duplicate_samples": true,
+    "same_epoch_seed_reproducibility": true,
+    "different_epoch_order": true
+  },
+  "loss_optimization_tests_passed": 4,
+  "gradient_accumulation_maximum_error": 1.4901161193847656e-08,
+  "cross_engine_metric_errors": {
+    "macro_ap": 0.0,
+    "accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "macro_f1": 0.0,
+    "multiclass_brier_sum": 0.0
+  },
+  "atomic_checkpoint_replay_error": 0.0,
+  "status": "TRAINING_COMPONENT_TESTS_PASS"
+}

@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-11-28T09:03:37.502369+00:00",
+  "repository_archive": "PHASE8_PRIVATE_REPOSITORY.zip",
+  "repository_archive_sha256": "d0c315aabc21b501be71a4f32ae771c35add642df4621849f24fac6fce527ba2",
+  "repository_manifest_files_verified": 205,
+  "consolidated_scientific_checks_passed": 30,
+  "consolidated_evidence_hashes_verified": 9,
+  "fresh_repository_extraction": true,
+  "independent_python_processes": true,
+  "independent_notebook_kernels": true,
+  "fresh_dependency_installation": false,
+  "package_verifier_pass": true,
+  "automated_tests_pass": true,
+  "automated_test_count": 20,
+  "notebooks_passed": 3,
+  "notebook_reports": [
+    {
+      "notebook": "01_evidence_and_synthetic_checks.ipynb",
+      "execution_pass": true,
+      "artifact_free_mode": true
+    },
+    {
+      "notebook": "02_authorized_v4_inference.ipynb",
+      "execution_pass": true,
+      "artifact_free_mode": true
+    },
+    {
+      "notebook": "03_authorized_nine_model_comparison.ipynb",
+      "execution_pass": true,
+      "artifact_free_mode": true
+    }
+  ],
+  "restricted_binary_screening_pass": true,
+  "repository_source_hashes_unchanged": true,
+  "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "xgboost": "3.4.1",
+    "transformers": "5.22.1",
+    "nbformat": "5.11.1",
+    "nbclient": "0.10.4",
+    "pytest": "8.4.2"
+  },
+  "original_xgboost_version": "3.4.1",
+  "isolated_cpu_xgboost_version": "3.4.1",
+  "isolated_cpu_dependency_installed": true,
+  "original_dependency_environment_modified": false,
+  "previous_authorized_inference_models_passed": 9,
+  "fresh_authorized_clinical_inference_executed": false,
+  "fresh_raw_bigquery_extraction_replayed": false,
+  "full_clinical_retraining_reproduced": false,
+  "full_raw_to_model_reproduction_claimed": false,
+  "patient_records_exported": false,
+  "original_research_artifacts_modified": false,
+  "github_integration_completed": false,
+  "status": "FINAL_ISOLATED_SOURCE_ACCEPTANCE_PASS"
+}

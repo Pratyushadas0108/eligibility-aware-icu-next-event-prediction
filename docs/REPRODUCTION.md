@@ -15,3 +15,8 @@ The historical SQL, target-only adjudication, original sequence loader and TRAIN
 M07 documented a frozen TEST checkpoint replay with 2,735 stays and 100% top-1 agreement across the three MOMENT variants. U10 documented the nine-model synthetic demonstration. The original manuscript evidence contains the full matched TEST aggregate metrics, per-class results, confidence intervals, paired comparisons, precision-recall coordinates and selected attribution evidence. The 512-event case is a compute stress test, not clinical evaluation.
 
 For the new refactored adapters, the author-reported Phase 7D artifact-backed CPU run passed all three notebooks, exact encoder reconstruction and all nine pipeline checks. See `verification/phase7_authorized_acceptance_report.json` and its provenance note. The archived U-series source cells retain the original intermediate stops, dependencies and historical file paths; do not mistake them for the three clean notebooks. The two authorized notebooks skip explicitly when ICU_ARTIFACT_DIR is unset.
+
+
+## Final R01–R06 verification update
+
+See [final scoped reproducibility acceptance](FINAL_REPRODUCIBILITY_ACCEPTANCE.md) for the later full intermediate-sequence replay, clinical TEST target reconstruction, archived nine-model metric and independent bootstrap replay, interpretability aggregate reconciliation, and CPU-only Phase 8 acceptance. Earlier scope statements describe their dated verification stage. Full raw-to-model retraining and public disclosure are not certified.

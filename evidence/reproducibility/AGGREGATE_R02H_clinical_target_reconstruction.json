@@ -1,0 +1,67 @@
+{
+  "clinical_test_stays_reconstructed": 4500,
+  "clinical_test_evaluable_stays": 2735,
+  "clinical_test_excluded_stays": 1765,
+  "class_counts": [
+    480,
+    1993,
+    148,
+    114
+  ],
+  "adjudication_reason_counts": {
+    "EARLIEST_EVENT_TIE": 4,
+    "INCOMPLETE_OUTCOME_OBSERVATION": 1609,
+    "NO_ELIGIBLE_CLINICAL_CANDIDATE": 150,
+    "POSITIVE_EVENT_OUTSIDE_HORIZON": 2,
+    "VALID_EVENT": 2255,
+    "VALID_NO_EVENT": 480
+  },
+  "target_fields_compared": 6,
+  "target_fields_exact": 6,
+  "field_reports": [
+    {
+      "field": "stay_ids",
+      "values_compared": 4500,
+      "mismatches": 0,
+      "maximum_absolute_error": null,
+      "pass": true
+    },
+    {
+      "field": "next_event_label",
+      "values_compared": 4500,
+      "mismatches": 0,
+      "maximum_absolute_error": null,
+      "pass": true
+    },
+    {
+      "field": "next_event_valid_mask",
+      "values_compared": 4500,
+      "mismatches": 0,
+      "maximum_absolute_error": null,
+      "pass": true
+    },
+    {
+      "field": "time_to_next_event",
+      "values_compared": 4500,
+      "mismatches": 0,
+      "maximum_absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "field": "tie_count",
+      "values_compared": 4500,
+      "mismatches": 0,
+      "maximum_absolute_error": null,
+      "pass": true
+    },
+    {
+      "field": "adjudication_reason",
+      "values_compared": 4500,
+      "mismatches": 0,
+      "maximum_absolute_error": null,
+      "pass": true
+    }
+  ],
+  "clinical_test_target_reconstruction_pass": true,
+  "status": "CLINICAL_TEST_TARGET_RECONSTRUCTION_EXACT_PASS"
+}

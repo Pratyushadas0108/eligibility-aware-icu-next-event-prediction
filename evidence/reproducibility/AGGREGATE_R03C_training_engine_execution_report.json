@@ -1,0 +1,9 @@
+{
+  "synthetic_train_examples": 12785,
+  "synthetic_validation_examples": 2621,
+  "synthetic_training_seeds_passed": 3,
+  "complete_synthetic_training_loop_executed": true,
+  "checkpoint_save_restore_pass": true,
+  "ensemble_aggregation_maximum_error": 0.0,
+  "status": "SYNTHETIC_TRAINING_ENGINE_EXECUTION_PASS"
+}

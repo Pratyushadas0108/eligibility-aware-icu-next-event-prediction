@@ -19,3 +19,8 @@ Retrospective single-center MIMIC-IV study, outcome-enriched sample and three se
 
 ## Private review only
 The author authorized a private GitHub upload. Do not change repository visibility, publish a public release, or redistribute restricted weights, data or fitted artifacts until the relevant approvals are obtained. Earlier phase status records are preserved as dated historical evidence.
+
+
+## Final R01–R06 verification update
+
+See [final scoped reproducibility acceptance](FINAL_REPRODUCIBILITY_ACCEPTANCE.md) for the later full intermediate-sequence replay, clinical TEST target reconstruction, archived nine-model metric and independent bootstrap replay, interpretability aggregate reconciliation, and CPU-only Phase 8 acceptance. Earlier scope statements describe their dated verification stage. Full raw-to-model retraining and public disclosure are not certified.

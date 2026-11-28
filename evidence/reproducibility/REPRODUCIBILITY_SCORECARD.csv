@@ -1,0 +1,26 @@
+verification,count,status
+Artifact registry,231,Locked
+Original sampled ICU stays,30000,Verified
+Final evaluable ICU stays,18141,Verified
+Patient split overlap,0,Exact pass
+TRAIN events refitted,4717581,Pass
+Encoded retained events,6717281,Exact pass
+Sequence partitions,96,Exact pass
+Encoded model fields,14,Exact pass
+Clinical TEST target stays,4500,Exact pass
+Clinical TEST target fields,6,Exact pass
+Target boundary tests,15,Pass
+Training configuration files,16,Hash verified
+Training histories,67,Inspected
+Checkpoint selection checks,45,Pass
+Training source modules,4,Imported
+Synthetic training seeds,3,Pass
+Clinical model metrics,9,Pass
+Three-seed ensembles,8,Exact pass
+Cross-archive prediction comparisons,6,Exact pass
+Independent bootstrap draws,5000,Completed
+Positive paired confidence intervals,8,Unadjusted
+Interpretability models,15,Archived evidence
+Historical interpretability artifacts,247,Archived evidence
+V4 component perturbation checks,7,Pass
+Interpretability numerical references,10,Pass

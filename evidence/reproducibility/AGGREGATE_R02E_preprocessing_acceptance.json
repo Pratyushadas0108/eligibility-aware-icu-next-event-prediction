@@ -1,0 +1,14 @@
+{
+  "acceptance_checks_passed": 17,
+  "acceptance_checks_total": 17,
+  "original_sampled_patients": 30000,
+  "final_evaluable_patients": 18141,
+  "patient_level_split_overlap": 0,
+  "train_events_refitted": 4717581,
+  "sequence_stays_reproduced_exactly": 30000,
+  "sequence_partitions_verified": 96,
+  "encoded_model_fields": 14,
+  "retained_encoded_events": 6717281,
+  "maximum_sequence_numerical_error": 0.0,
+  "status": "INTERMEDIATE_PREPROCESSING_REPRODUCTION_PASS"
+}

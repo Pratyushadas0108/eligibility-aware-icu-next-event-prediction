@@ -48,3 +48,8 @@ The selected V4 matched TEST macro-AP was approximately 0.4613, versus 0.4310 fo
 This source tree preserves all 26 original GitHub files by blob hash (canonical replacements and retired aliases have exact copies under `provenance/github_base/`). The candidate is intended for a private review branch preserving existing Git history. See [current acceptance and release scope](docs/CURRENT_ACCEPTANCE_AND_LIMITATIONS.md), [reproduction](docs/REPRODUCTION.md) and [release review](docs/RELEASE_REVIEW.md). The older merge plan and phase-status files are historical provenance, not current instructions. Historical status documents remain intact for provenance; use the [Phase 7 acceptance report](docs/PHASE7_ACCEPTANCE.md) for updated verification scope.
 
 No real patient rows, patient-level prediction arrays, fitted preprocessing tables or checkpoints are intentionally included. This candidate has not received final author disclosure or licensing approval. Automated and manual source screening does not establish authorization to publish. Keep it private until all authors/institution approve disclosure and licensing. Full raw BigQuery-to-retraining-to-results execution from this tree has not been certified.
+
+
+## Final R01–R06 verification update
+
+See [final scoped reproducibility acceptance](docs/FINAL_REPRODUCIBILITY_ACCEPTANCE.md) for the later full intermediate-sequence replay, clinical TEST target reconstruction, archived nine-model metric and independent bootstrap replay, interpretability aggregate reconciliation, and CPU-only Phase 8 acceptance. Earlier scope statements describe their dated verification stage. Full raw-to-model retraining and public disclosure are not certified.

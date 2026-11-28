@@ -1,0 +1,158 @@
+{
+  "historical_integration_stages_verified": 13,
+  "historically_verified_interpretability_artifacts": 247,
+  "individual_model_interpretations": 15,
+  "direct_comparison_models": 7,
+  "historical_bootstrap_draws": 1000,
+  "historical_leave_one_seed_out_comparisons": 63,
+  "v4_component_checks_passed": 7,
+  "v4_component_reports": [
+    {
+      "component": "feature",
+      "baseline_macro_ap": 0.4997093245835147,
+      "perturbed_macro_ap": 0.3779642236178233,
+      "macro_ap_drop": 0.1217451009656914,
+      "ci_lower": 0.0959870657126324,
+      "ci_upper": 0.1436413833687635,
+      "absolute_reproduction_error": 8.326672684688674e-17,
+      "pass": true
+    },
+    {
+      "component": "event_type",
+      "baseline_macro_ap": 0.4997093245835147,
+      "perturbed_macro_ap": 0.4977932377937245,
+      "macro_ap_drop": 0.0019160867897902,
+      "ci_lower": -0.0025180658725547,
+      "ci_upper": 0.0059088817983337,
+      "absolute_reproduction_error": 4.445228907190568e-17,
+      "pass": true
+    },
+    {
+      "component": "source",
+      "baseline_macro_ap": 0.4997093245835147,
+      "perturbed_macro_ap": 0.4904290300934005,
+      "macro_ap_drop": 0.0092802944901141,
+      "ci_lower": -2.82642632686538e-05,
+      "ci_upper": 0.0179965293424359,
+      "absolute_reproduction_error": 7.979727989493313e-17,
+      "pass": true
+    },
+    {
+      "component": "unit",
+      "baseline_macro_ap": 0.4997093245835147,
+      "perturbed_macro_ap": 0.4845807440959345,
+      "macro_ap_drop": 0.0151285804875802,
+      "ci_lower": 0.0089582676069798,
+      "ci_upper": 0.0215521476850844,
+      "absolute_reproduction_error": 4.336808689942018e-17,
+      "pass": true
+    },
+    {
+      "component": "category",
+      "baseline_macro_ap": 0.4997093245835147,
+      "perturbed_macro_ap": 0.461544550774389,
+      "macro_ap_drop": 0.0381647738091257,
+      "ci_lower": 0.0231873388152641,
+      "ci_upper": 0.0490778440133809,
+      "absolute_reproduction_error": 9.020562075079397e-17,
+      "pass": true
+    },
+    {
+      "component": "continuous",
+      "baseline_macro_ap": 0.4997093245835147,
+      "perturbed_macro_ap": 0.3738704202635883,
+      "macro_ap_drop": 0.1258389043199264,
+      "ci_lower": 0.1015104876677792,
+      "ci_upper": 0.1484235861199196,
+      "absolute_reproduction_error": 0.0,
+      "pass": true
+    },
+    {
+      "component": "relative_time",
+      "baseline_macro_ap": 0.4997093245835147,
+      "perturbed_macro_ap": 0.4602599102724622,
+      "macro_ap_drop": 0.0394494143110525,
+      "ci_lower": 0.0242655073751684,
+      "ci_upper": 0.0541155979728356,
+      "absolute_reproduction_error": 3.469446951953614e-17,
+      "pass": true
+    }
+  ],
+  "mean_bootstrap_feature_spearman": 0.9986825412405439,
+  "mean_bootstrap_top10_overlap": 9.810333333333332,
+  "top_component_perturbation_agreement": 0.7142857142857143,
+  "manuscript_reference_checks_passed": 10,
+  "manuscript_reference_reports": [
+    {
+      "metric": "v4_validation_macro_ap",
+      "archived_value": 0.49970932458351475,
+      "recovered_reference": 0.49970932458351475,
+      "absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "metric": "v4_component_rank_consistency",
+      "archived_value": 0.9603174603174605,
+      "recovered_reference": 0.9603174603174605,
+      "absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "metric": "v4_feature_rank_consistency",
+      "archived_value": 0.6932405264511302,
+      "recovered_reference": 0.6932405264511302,
+      "absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "metric": "v4_relative_time_macro_ap_drop",
+      "archived_value": 0.0394494143110525,
+      "recovered_reference": 0.0394494143110525,
+      "absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "metric": "cross_model_feature_rank_agreement",
+      "archived_value": 0.7284237612770205,
+      "recovered_reference": 0.7284237612770205,
+      "absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "metric": "cross_model_family_rank_agreement",
+      "archived_value": 0.895141895141895,
+      "recovered_reference": 0.895141895141895,
+      "absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "metric": "bootstrap_feature_rank_stability",
+      "archived_value": 0.9986825412405439,
+      "recovered_reference": 0.9986825412405439,
+      "absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "metric": "bootstrap_top10_overlap",
+      "archived_value": 9.810333333333332,
+      "recovered_reference": 9.810333333333332,
+      "absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "metric": "leave_one_seed_out_stability",
+      "archived_value": 0.9722884776452241,
+      "recovered_reference": 0.9722884776452241,
+      "absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "metric": "top_component_perturbation_agreement",
+      "archived_value": 0.7142857142857143,
+      "recovered_reference": 0.7142857142857143,
+      "absolute_error": 0.0,
+      "pass": true
+    }
+  ],
+  "status": "INTERPRETABILITY_AGGREGATE_RECONCILIATION_PASS"
+}

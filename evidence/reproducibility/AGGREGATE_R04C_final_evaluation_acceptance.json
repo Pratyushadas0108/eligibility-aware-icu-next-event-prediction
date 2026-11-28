@@ -1,0 +1,614 @@
+{
+  "unified_archive_sha256": "9ee09a30258bf565a7c3d48166d38f21574441c9edf9e7c119a35a3c30d29a47",
+  "test_cohort_size": 2735,
+  "class_counts": [
+    480,
+    1993,
+    148,
+    114
+  ],
+  "model_identity_mapping": [
+    {
+      "model_id": "V4",
+      "archived_model_name": "V4 Transformer",
+      "canonical_name": "V4 Transformer"
+    },
+    {
+      "model_id": "ORIGINAL",
+      "archived_model_name": "Original Transformer",
+      "canonical_name": "Original Transformer"
+    },
+    {
+      "model_id": "XGB",
+      "archived_model_name": "XGBoost",
+      "canonical_name": "XGBoost"
+    },
+    {
+      "model_id": "STANDARD",
+      "archived_model_name": "Standard Transformer",
+      "canonical_name": "Standard Transformer"
+    },
+    {
+      "model_id": "LOGISTIC",
+      "archived_model_name": "Pooled logistic regression",
+      "canonical_name": "Logistic Regression"
+    },
+    {
+      "model_id": "B03",
+      "archived_model_name": "STraTS",
+      "canonical_name": "STraTS"
+    },
+    {
+      "model_id": "B02-B",
+      "archived_model_name": "Fine-tuned pretrained MOMENT",
+      "canonical_name": "Fine-tuned MOMENT"
+    },
+    {
+      "model_id": "B02-C",
+      "archived_model_name": "Random-initialized MOMENT",
+      "canonical_name": "Random-initialized MOMENT"
+    },
+    {
+      "model_id": "B02-A",
+      "archived_model_name": "Frozen pretrained MOMENT",
+      "canonical_name": "Frozen MOMENT"
+    }
+  ],
+  "models_metric_parity_passed": 9,
+  "seed_ensembles_passed": 8,
+  "cross_archive_checks_passed": 6,
+  "model_reports": [
+    {
+      "model": "V4 Transformer",
+      "expected_macro_ap": 0.46130786,
+      "macro_ap_difference": 4.374308248955572e-09,
+      "metrics": {
+        "macro_ap": 0.46130785562569177,
+        "macro_auroc": 0.8209565438755395,
+        "accuracy": 0.7535648994515539,
+        "balanced_accuracy": 0.36898735241136776,
+        "macro_f1": 0.399456580691634,
+        "multiclass_brier_sum": 0.35360293401935783,
+        "log_loss": 0.6532481742566636,
+        "class_AP": [
+          0.4370873959092968,
+          0.9162156017439026,
+          0.24586626082589366,
+          0.24606216402367403
+        ],
+        "class_AUROC": [
+          0.7735541389504804,
+          0.8113464511234063,
+          0.8541094244611832,
+          0.8448161609670877
+        ],
+        "class_recall": [
+          0.19375,
+          0.9668840943301555,
+          0.14864864864864866,
+          0.16666666666666666
+        ],
+        "class_precision": [
+          0.5568862275449101,
+          0.7836518910126068,
+          0.36666666666666664,
+          0.3877551020408163
+        ],
+        "maximum_probability_sum_error": 8.651113603264093e-08
+      },
+      "pass": true
+    },
+    {
+      "model": "Original Transformer",
+      "expected_macro_ap": 0.43098763,
+      "macro_ap_difference": 3.985406560325089e-09,
+      "metrics": {
+        "macro_ap": 0.43098762601459345,
+        "macro_auroc": 0.7992451689756568,
+        "accuracy": 0.749908592321755,
+        "balanced_accuracy": 0.3574472892856148,
+        "macro_f1": 0.3827676510921793,
+        "multiclass_brier_sum": 0.3653386187091928,
+        "log_loss": 0.6772077578506065,
+        "class_AP": [
+          0.39343161852721464,
+          0.9068552056870284,
+          0.21061826864860259,
+          0.2130454111955282
+        ],
+        "class_AUROC": [
+          0.7505792682926828,
+          0.7911139121696829,
+          0.8208062140222945,
+          0.834481281417967
+        ],
+        "class_recall": [
+          0.2708333333333333,
+          0.9503261414952333,
+          0.0945945945945946,
+          0.11403508771929824
+        ],
+        "class_precision": [
+          0.47619047619047616,
+          0.7937971500419112,
+          0.4,
+          0.3170731707317073
+        ],
+        "maximum_probability_sum_error": 1.4081888366490602e-07
+      },
+      "pass": true
+    },
+    {
+      "model": "XGBoost",
+      "expected_macro_ap": 0.42650676,
+      "macro_ap_difference": 2.484254468804181e-10,
+      "metrics": {
+        "macro_ap": 0.42650676024842543,
+        "macro_auroc": 0.7953008121060261,
+        "accuracy": 0.7484460694698355,
+        "balanced_accuracy": 0.31896443257601226,
+        "macro_f1": 0.3321451381439462,
+        "multiclass_brier_sum": 0.3655326798782621,
+        "log_loss": 0.6770906523632846,
+        "class_AP": [
+          0.37832450631594944,
+          0.9055455160252612,
+          0.2301525498174247,
+          0.1920044688350663
+        ],
+        "class_AUROC": [
+          0.7385218033998522,
+          0.7845275174701752,
+          0.8313736039866693,
+          0.8267803235674076
+        ],
+        "class_recall": [
+          0.19375,
+          0.9734069242348219,
+          0.0472972972972973,
+          0.06140350877192982
+        ],
+        "class_precision": [
+          0.48186528497409326,
+          0.7744510978043913,
+          0.3888888888888889,
+          0.3684210526315789
+        ],
+        "maximum_probability_sum_error": 7.570876436879814e-08
+      },
+      "pass": true
+    },
+    {
+      "model": "Standard Transformer",
+      "expected_macro_ap": 0.41695045,
+      "macro_ap_difference": 3.1859337390471865e-10,
+      "metrics": {
+        "macro_ap": 0.41695045031859335,
+        "macro_auroc": 0.7867201786301452,
+        "accuracy": 0.7488117001828154,
+        "balanced_accuracy": 0.30756597162496435,
+        "macro_f1": 0.31222934803928126,
+        "multiclass_brier_sum": 0.3695981964304608,
+        "log_loss": 0.6976753632233039,
+        "class_AP": [
+          0.3836731626064649,
+          0.9012821412689506,
+          0.2082140717514095,
+          0.17463242564754816
+        ],
+        "class_AUROC": [
+          0.743919992609017,
+          0.7874785468817409,
+          0.822989688567578,
+          0.7924924864622449
+        ],
+        "class_recall": [
+          0.1875,
+          0.9779227295534371,
+          0.0472972972972973,
+          0.017543859649122806
+        ],
+        "class_precision": [
+          0.4838709677419355,
+          0.7737197300516078,
+          0.2916666666666667,
+          0.3333333333333333
+        ],
+        "maximum_probability_sum_error": 8.748126367752462e-08
+      },
+      "pass": true
+    },
+    {
+      "model": "Logistic Regression",
+      "expected_macro_ap": 0.38857635,
+      "macro_ap_difference": 3.245036017673897e-09,
+      "metrics": {
+        "macro_ap": 0.38857635324503603,
+        "macro_auroc": 0.7596660950082768,
+        "accuracy": 0.7290676416819013,
+        "balanced_accuracy": 0.2991790166721505,
+        "macro_f1": 0.3067021769085159,
+        "multiclass_brier_sum": 0.3923472458794498,
+        "log_loss": 0.7287940300084856,
+        "class_AP": [
+          0.2892171864262182,
+          0.8815330095284446,
+          0.20855879234122876,
+          0.1749964246842527
+        ],
+        "class_AUROC": [
+          0.689320029563932,
+          0.7396068179328458,
+          0.8264085500266405,
+          0.783328982509689
+        ],
+        "class_recall": [
+          0.08333333333333333,
+          0.9708981435022579,
+          0.08108108108108109,
+          0.06140350877192982
+        ],
+        "class_precision": [
+          0.3305785123966942,
+          0.7523328149300156,
+          0.4,
+          0.5833333333333334
+        ],
+        "maximum_probability_sum_error": 4.440892098500626e-16
+      },
+      "pass": true
+    },
+    {
+      "model": "STraTS",
+      "expected_macro_ap": 0.42253676,
+      "macro_ap_difference": 2.4834784784211195e-09,
+      "metrics": {
+        "macro_ap": 0.42253675751652153,
+        "macro_auroc": 0.7874091831922259,
+        "accuracy": 0.7455210237659964,
+        "balanced_accuracy": 0.32479134831083756,
+        "macro_f1": 0.34075548323687616,
+        "multiclass_brier_sum": 0.3727030888326597,
+        "log_loss": 0.6953431311847396,
+        "class_AP": [
+          0.36108867160475966,
+          0.9022216921077596,
+          0.21630708159871476,
+          0.2105295847548521
+        ],
+        "class_AUROC": [
+          0.7353261271249076,
+          0.7774393666241548,
+          0.820362206040598,
+          0.8165090329792433
+        ],
+        "class_recall": [
+          0.15,
+          0.9749121926743602,
+          0.12162162162162163,
+          0.05263157894736842
+        ],
+        "class_precision": [
+          0.4472049689440994,
+          0.7741035856573705,
+          0.35294117647058826,
+          0.46153846153846156
+        ],
+        "maximum_probability_sum_error": 8.846109267324209e-08
+      },
+      "pass": true
+    },
+    {
+      "model": "Fine-tuned MOMENT",
+      "expected_macro_ap": 0.40641391,
+      "macro_ap_difference": 1.3967051959440369e-09,
+      "metrics": {
+        "macro_ap": 0.4064139086032948,
+        "macro_auroc": 0.7737773888593941,
+        "accuracy": 0.7407678244972578,
+        "balanced_accuracy": 0.31958028084961665,
+        "macro_f1": 0.32965431409700247,
+        "multiclass_brier_sum": 0.37584235028422136,
+        "log_loss": 0.7023837518093569,
+        "class_AP": [
+          0.3577815123086054,
+          0.8993325875980437,
+          0.22700490431786205,
+          0.14153663018866805
+        ],
+        "class_AUROC": [
+          0.7313793422025129,
+          0.7719159916851838,
+          0.8172672092270081,
+          0.7745470123228713
+        ],
+        "class_recall": [
+          0.20208333333333334,
+          0.9593577521324637,
+          0.10810810810810811,
+          0.008771929824561403
+        ],
+        "class_precision": [
+          0.44495412844036697,
+          0.7747163695299838,
+          0.36363636363636365,
+          0.2
+        ],
+        "maximum_probability_sum_error": 9.592622518539429e-08
+      },
+      "pass": true
+    },
+    {
+      "model": "Random-initialized MOMENT",
+      "expected_macro_ap": 0.38066529,
+      "macro_ap_difference": 3.965271833106243e-09,
+      "metrics": {
+        "macro_ap": 0.38066528603472816,
+        "macro_auroc": 0.7500029274942027,
+        "accuracy": 0.6957952468007312,
+        "balanced_accuracy": 0.35259743376057545,
+        "macro_f1": 0.3646806674856977,
+        "multiclass_brier_sum": 0.41560265604444485,
+        "log_loss": 0.7720251260175135,
+        "class_AP": [
+          0.31699495851144643,
+          0.8921234812534873,
+          0.18531035531417675,
+          0.12823234905980208
+        ],
+        "class_AUROC": [
+          0.7090872135994086,
+          0.7531183941639403,
+          0.7897857269716566,
+          0.7480203752418054
+        ],
+        "class_recall": [
+          0.3104166666666667,
+          0.8650275965880582,
+          0.0945945945945946,
+          0.14035087719298245
+        ],
+        "class_precision": [
+          0.34894613583138173,
+          0.7930082796688133,
+          0.3111111111111111,
+          0.1797752808988764
+        ],
+        "maximum_probability_sum_error": 9.099797648737251e-08
+      },
+      "pass": true
+    },
+    {
+      "model": "Frozen MOMENT",
+      "expected_macro_ap": 0.37766589,
+      "macro_ap_difference": 3.2916630532398017e-10,
+      "metrics": {
+        "macro_ap": 0.3776658896708337,
+        "macro_auroc": 0.7456259393904955,
+        "accuracy": 0.7363802559414991,
+        "balanced_accuracy": 0.28033108433749987,
+        "macro_f1": 0.2713788692171518,
+        "multiclass_brier_sum": 0.40127080210278887,
+        "log_loss": 0.7774971336837536,
+        "class_AP": [
+          0.3174367133308271,
+          0.8854067797752221,
+          0.18334300333486056,
+          0.12447706224242505
+        ],
+        "class_AUROC": [
+          0.6961326681448633,
+          0.7416774073137382,
+          0.7947455573083713,
+          0.7499481247950093
+        ],
+        "class_recall": [
+          0.10208333333333333,
+          0.9834420471650778,
+          0.02702702702702703,
+          0.008771929824561403
+        ],
+        "class_precision": [
+          0.4537037037037037,
+          0.7489491784486053,
+          0.5,
+          0.5
+        ],
+        "maximum_probability_sum_error": 8.921294170072258e-08
+      },
+      "pass": true
+    }
+  ],
+  "seed_ensemble_reports": [
+    {
+      "model": "V4 Transformer",
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "maximum_absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "model": "Original Transformer",
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "maximum_absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "model": "XGBoost",
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "maximum_absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "model": "Standard Transformer",
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "maximum_absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "model": "STraTS",
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "maximum_absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "model": "Fine-tuned MOMENT",
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "maximum_absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "model": "Random-initialized MOMENT",
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "maximum_absolute_error": 0.0,
+      "pass": true
+    },
+    {
+      "model": "Frozen MOMENT",
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "maximum_absolute_error": 0.0,
+      "pass": true
+    }
+  ],
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 20261128,
+  "bootstrap_method": "class_stratified_paired",
+  "bootstrap_model_intervals": [
+    {
+      "model": "V4 Transformer",
+      "ci_lower": 0.4400943468019593,
+      "ci_upper": 0.4913860891913925
+    },
+    {
+      "model": "Original Transformer",
+      "ci_lower": 0.41250260808532596,
+      "ci_upper": 0.46035453884022987
+    },
+    {
+      "model": "XGBoost",
+      "ci_lower": 0.40914758151847996,
+      "ci_upper": 0.4538616090363717
+    },
+    {
+      "model": "Standard Transformer",
+      "ci_lower": 0.3997202000833535,
+      "ci_upper": 0.4412926566052507
+    },
+    {
+      "model": "Logistic Regression",
+      "ci_lower": 0.37133827623381377,
+      "ci_upper": 0.414244117104454
+    },
+    {
+      "model": "STraTS",
+      "ci_lower": 0.40490813158816036,
+      "ci_upper": 0.4486048823826763
+    },
+    {
+      "model": "Fine-tuned MOMENT",
+      "ci_lower": 0.3902799987775132,
+      "ci_upper": 0.4318997031971459
+    },
+    {
+      "model": "Random-initialized MOMENT",
+      "ci_lower": 0.3663531216901283,
+      "ci_upper": 0.4056894851862246
+    },
+    {
+      "model": "Frozen MOMENT",
+      "ci_lower": 0.3633082373988972,
+      "ci_upper": 0.4014712383927778
+    }
+  ],
+  "bootstrap_comparisons": [
+    {
+      "comparison": "V4 vs Original Transformer",
+      "observed_macro_ap_difference": 0.030320229611098315,
+      "ci_lower": 0.010438322070226474,
+      "ci_upper": 0.04953441404366921,
+      "ci_excludes_zero": true
+    },
+    {
+      "comparison": "V4 vs XGBoost",
+      "observed_macro_ap_difference": 0.03480109537726633,
+      "ci_lower": 0.015291296862621569,
+      "ci_upper": 0.05527407364656145,
+      "ci_excludes_zero": true
+    },
+    {
+      "comparison": "V4 vs Standard Transformer",
+      "observed_macro_ap_difference": 0.04435740530709842,
+      "ci_lower": 0.025327529265117273,
+      "ci_upper": 0.06609761862598365,
+      "ci_excludes_zero": true
+    },
+    {
+      "comparison": "V4 vs Logistic Regression",
+      "observed_macro_ap_difference": 0.07273150238065573,
+      "ci_lower": 0.051537016782576314,
+      "ci_upper": 0.09629556148045364,
+      "ci_excludes_zero": true
+    },
+    {
+      "comparison": "V4 vs STraTS",
+      "observed_macro_ap_difference": 0.03877109810917023,
+      "ci_lower": 0.020489971438072227,
+      "ci_upper": 0.058878260041039965,
+      "ci_excludes_zero": true
+    },
+    {
+      "comparison": "V4 vs Fine-tuned MOMENT",
+      "observed_macro_ap_difference": 0.05489394702239697,
+      "ci_lower": 0.03397016890198061,
+      "ci_upper": 0.07684714681681437,
+      "ci_excludes_zero": true
+    },
+    {
+      "comparison": "V4 vs Random-initialized MOMENT",
+      "observed_macro_ap_difference": 0.08064256959096361,
+      "ci_lower": 0.056422553999223045,
+      "ci_upper": 0.10477767488171323,
+      "ci_excludes_zero": true
+    },
+    {
+      "comparison": "V4 vs Frozen MOMENT",
+      "observed_macro_ap_difference": 0.08364196595485807,
+      "ci_lower": 0.06110523422555943,
+      "ci_upper": 0.10729890926040507,
+      "ci_excludes_zero": true
+    }
+  ],
+  "original_bootstrap_rng_reproduced": false,
+  "status": "NINE_MODEL_ARCHIVED_EVALUATION_PASS"
+}

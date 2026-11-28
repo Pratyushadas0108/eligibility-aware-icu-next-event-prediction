@@ -1,0 +1,149 @@
+{
+  "created_utc": "2026-11-28T08:57:30.972778+00:00",
+  "acceptance_checks_passed": 30,
+  "acceptance_checks_total": 30,
+  "checks": {
+    "Registry contains 231 locked artifacts": true,
+    "Preprocessing acceptance 17 of 17": true,
+    "Original sampled cohort contains 30000 stays": true,
+    "Final evaluable cohort contains 18141 stays": true,
+    "Patient-level split overlap is zero": true,
+    "TRAIN-only preprocessing refit passed": true,
+    "All 96 sequence partitions verified": true,
+    "All 30000 sequences reproduced exactly": true,
+    "All 14 encoded input fields verified": true,
+    "Retained event count reproduced": true,
+    "Maximum sequence numerical error is zero": true,
+    "Original target builder passed 15 boundary tests": true,
+    "All 4500 clinical TEST targets reconstructed": true,
+    "All six clinical TEST target fields exact": true,
+    "Clinical TEST target reconstruction passed": true,
+    "All 16 training configuration files verified": true,
+    "All 67 training histories inspected": true,
+    "All four training modules imported": true,
+    "Training component tests passed": true,
+    "All three synthetic training seeds passed": true,
+    "Synthetic training checkpoint replay passed": true,
+    "All nine clinical model metric checks passed": true,
+    "All eight three-seed ensembles verified": true,
+    "All six cross-archive checks passed": true,
+    "Independent 5000-draw bootstrap completed": true,
+    "All eight independent paired intervals positive": true,
+    "All seven V4 interpretability component checks passed": true,
+    "All ten interpretability reference checks passed": true,
+    "Interpretability reporting boundaries preserved": true,
+    "Previous authorized nine-model inference passed": true
+  },
+  "verified_stage_reports": 9,
+  "stage_report_fingerprints": [
+    {
+      "filename": "R02E_preprocessing_acceptance.json",
+      "status": "INTERMEDIATE_PREPROCESSING_REPRODUCTION_PASS",
+      "sha256": "80dfed580674879314b25a8c6daa6932fca22b10119566e3978b0e9d454d1193",
+      "pass": true
+    },
+    {
+      "filename": "R02F_upstream_reproduction_contract.json",
+      "status": "UPSTREAM_REPRODUCTION_CONTRACT_AUDITED",
+      "sha256": "22b9428e98defd7aa80936c8a70d799e0ec2a3a05f01c397ec4d986aa6612d3e",
+      "pass": true
+    },
+    {
+      "filename": "R02G_target_builder_execution_report.json",
+      "status": "TARGET_BUILDER_EXECUTION_PASS",
+      "sha256": "a6354e810d847967e4f5c26a10a9fa71bfeff85c82d33fae1d6f3aaed3c61b82",
+      "pass": true
+    },
+    {
+      "filename": "R02H_clinical_target_reconstruction.json",
+      "status": "CLINICAL_TEST_TARGET_RECONSTRUCTION_EXACT_PASS",
+      "sha256": "be8b8621bf2e22f263bf1dd0d454053fd2b3ea95a825fbd3eaa0ee4dff5f904a",
+      "pass": true
+    },
+    {
+      "filename": "R03A_training_evidence_summary.json",
+      "status": "TRAINING_EVIDENCE_CONSOLIDATED",
+      "sha256": "4ec72cab99d0ef3b586ef4ffb4d3339108953d88fc2eece9dd094b38b67d677c",
+      "pass": true
+    },
+    {
+      "filename": "R03B_training_component_acceptance.json",
+      "status": "TRAINING_COMPONENT_TESTS_PASS",
+      "sha256": "bc3e971018d78a38811a53957bb71b0ab1d16d024e2467e0b8df260a01a24209",
+      "pass": true
+    },
+    {
+      "filename": "R03C_training_engine_execution_report.json",
+      "status": "SYNTHETIC_TRAINING_ENGINE_EXECUTION_PASS",
+      "sha256": "9ca695577696901c470a3111f6529eadb049d08d6ad0125f3744ad88ae64810d",
+      "pass": true
+    },
+    {
+      "filename": "R04C_final_evaluation_acceptance.json",
+      "status": "NINE_MODEL_ARCHIVED_EVALUATION_PASS",
+      "sha256": "ec397dfd2bd45049d1be28774c45edab2ccf5bcf19d5b04ce4a9f246e85d7f12",
+      "pass": true
+    },
+    {
+      "filename": "R05A_interpretability_acceptance.json",
+      "status": "INTERPRETABILITY_AGGREGATE_RECONCILIATION_PASS",
+      "sha256": "bc9a0ffb32b828a7edaae0a99f1eeb415985627087595c40c7937951c257b29a",
+      "pass": true
+    }
+  ],
+  "artifact_registry": {
+    "locked_artifacts": 231,
+    "historical_hash_verified": 195,
+    "current_fingerprint_only": 36,
+    "registry_sha256": "7f949a08737b64a4390fa2d3fb87b7bd68cf2bb774c3bd96f2853fb65b4faa36",
+    "registry_rows_exported": false
+  },
+  "previous_authorized_inference_models_passed": 9,
+  "clinical_test_target_reconstruction_exact": true,
+  "complete_intermediate_preprocessing_reproduced": true,
+  "nine_model_archived_evaluation_reproduced": true,
+  "synthetic_training_engine_verified": true,
+  "interpretability_aggregate_reconciled": true,
+  "verification_scope": {
+    "freshly_executed": {
+      "train_only_preprocessing_refit": true,
+      "staged_event_to_sequence_reproduction": true,
+      "clinical_test_target_adjudication": true,
+      "synthetic_v4_training_engine": true,
+      "archived_probability_metric_recalculation": true,
+      "independent_class_stratified_bootstrap": true,
+      "interpretability_aggregate_recalculation": true
+    },
+    "historical_evidence_reused": {
+      "selected_clinical_model_checkpoints": true,
+      "original_clinical_training_histories": true,
+      "original_authorized_inference_acceptance": true,
+      "development_target_parity": true,
+      "original_interpretability_integration": true
+    },
+    "not_freshly_reproduced": {
+      "raw_bigquery_extraction": true,
+      "raw_component_assembly_from_all_upstream_inputs": true,
+      "clinical_train_target_adjudication": true,
+      "clinical_validation_target_adjudication": true,
+      "full_nine_model_clinical_retraining": true,
+      "actual_v4_architecture_training": true,
+      "complete_strats_training_loop": true,
+      "complete_moment_training_loop": true,
+      "original_bootstrap_random_sequence": true,
+      "original_holm_adjustment": true,
+      "fresh_attribution_generation": true,
+      "fresh_perturbation_inference": true,
+      "fresh_attribution_bootstrap": true
+    },
+    "full_raw_to_model_reproduction_claimed": false,
+    "full_clinical_retraining_reproduction_claimed": false,
+    "prospective_clinical_validation_claimed": false,
+    "causal_attribution_claimed": false
+  },
+  "patient_level_artifacts_in_final_package": false,
+  "original_artifacts_modified": false,
+  "fresh_environment_acceptance_executed": false,
+  "github_integration_completed": false,
+  "status": "SCOPED_REPRODUCIBILITY_ACCEPTANCE_PASS"
+}
