@@ -26,7 +26,7 @@ The retrospective, matched patient-disjoint TEST cohort contains 2,735 evaluable
 | Random-initialized MOMENT | 0.3807 | 0.7500 |
 | Frozen MOMENT | 0.3777 | 0.7456 |
 
-Separate retrospective eligibility masking increased V4 Macro-AP to 0.5490 and eliminated 273 prior-event top-1 conflicts by construction. See the [aggregate evidence](evidence/manuscript/02_final_aggregate_evidence/) and [verification scope](docs/FINAL_REPRODUCIBILITY_ACCEPTANCE.md). The TEST cohort was examined in earlier study phases; these comparisons are exploratory. Results are specific to this outcome-enriched, retrospectively selected cohort.
+Separate retrospective eligibility masking increased V4 Macro-AP to 0.5490 and eliminated 273 prior-event top-1 conflicts by construction. See the [aggregate evidence](evidence/manuscript/02_final_aggregate_evidence/) and [verification scope](docs/FINAL_REPRODUCIBILITY_ACCEPTANCE.md). The proposed V4 Transformer was frozen before its final TEST evaluation, with model selection and hyperparameter optimisation conducted using development data. Earlier model versions had previously been evaluated on this TEST cohort; the V4 evaluation is not an independent, previously unseen holdout. These comparisons are exploratory and specific to this outcome-enriched, retrospectively selected cohort.
 
 ## Quick start — no clinical data or trained weights
 
